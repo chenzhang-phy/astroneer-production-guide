@@ -1,0 +1,6999 @@
+[
+  {
+    "gamePath": "/Game/Items/ItemTypes/Minables/Resin",
+    "current": false,
+    "rootClass": "Resin_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Compound_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -34
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Minables/Compound",
+    "current": false,
+    "rootClass": "Compound_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "Category": {
+        "raw": -11,
+        "objectName": "ItemCategory_Organics",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CatalogMesh": -30
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Minables/Organic",
+    "current": false,
+    "rootClass": "Organic_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Compound_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -34
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Minables/Lithium",
+    "current": false,
+    "rootClass": "Lithium_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Compound_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 7,
+      "CatalogMesh": -34
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Minables/Ammonium",
+    "current": false,
+    "rootClass": "Ammonium_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Compound_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 6,
+      "CatalogMesh": -34
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Intermediates/FuelStored",
+    "current": false,
+    "rootClass": "FuelStored_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Intermediates/Fuel",
+    "current": false,
+    "rootClass": "Fuel_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "Rubber_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 6,
+      "CatalogMesh": -43
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Minables/Malachite",
+    "current": false,
+    "rootClass": "Malachite_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Compound_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 9,
+      "CatalogMesh": -34
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Intermediates/Copper",
+    "current": false,
+    "rootClass": "Copper_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Carbon_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 4,
+      "CatalogMesh": -37
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Minables/Laterite",
+    "current": false,
+    "rootClass": "Laterite_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Compound_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 8,
+      "CatalogMesh": -34
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Intermediates/Aluminum",
+    "current": false,
+    "rootClass": "Aluminum_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Carbon_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -37
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Minables/Hematite",
+    "current": false,
+    "rootClass": "Hematite_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Compound_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 12,
+      "CatalogMesh": -34
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Intermediates/Iron",
+    "current": false,
+    "rootClass": "Iron_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Carbon_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 7,
+      "CatalogMesh": -37
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Minables/Wolframite",
+    "current": false,
+    "rootClass": "Wolframite_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Compound_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 11,
+      "CatalogMesh": -34
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Intermediates/Tungsten",
+    "current": false,
+    "rootClass": "Tungsten_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Carbon_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 6,
+      "CatalogMesh": -36
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Minables/Titanite",
+    "current": false,
+    "rootClass": "Titanite_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Compound_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 13,
+      "CatalogMesh": -34
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Intermediates/Titanium",
+    "current": false,
+    "rootClass": "Titanium_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Carbon_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 8,
+      "CatalogMesh": -38
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Intermediates/Carbon",
+    "current": false,
+    "rootClass": "Carbon_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "Category": {
+        "raw": -13,
+        "objectName": "ItemCategory_Organics",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 1,
+      "CatalogMesh": -34
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Composites/Steel",
+    "current": false,
+    "rootClass": "Steel_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "Rubber_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 9,
+      "CatalogMesh": -47
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Minables/Scrap",
+    "current": false,
+    "rootClass": "Scrap_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Compound_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -34
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Minables/Graphite",
+    "current": false,
+    "rootClass": "Graphite_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Compound_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 5,
+      "CatalogMesh": -34
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Minables/Sediment",
+    "current": false,
+    "rootClass": "Sediment_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -2,
+        "objectName": "Compound_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Minables/Astronium",
+    "current": false,
+    "rootClass": "Astronium_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Compound_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -36
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Collectibles/EXO_Chip_IT",
+    "current": false,
+    "rootClass": "EXO_Chip_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 12,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "Compound_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariationSequenceNumber": 4,
+      "CatalogMesh": -42
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/TetherBundle",
+    "current": true,
+    "rootClass": "TetherBundle_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 30,
+      "Category": {
+        "raw": -16,
+        "objectName": "ItemCategory_Backpack",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 2,
+      "CatalogMesh": -35
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/TetherPost",
+    "current": false,
+    "rootClass": "TetherPost_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Solar_Small",
+    "current": true,
+    "rootClass": "Solar_Small_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 300,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 1,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "Generator_Small_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -41
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Wind_Small_",
+    "current": true,
+    "rootClass": "Wind_Small__C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 300,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 7,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "Generator_Small_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -41
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Generator_Small",
+    "current": true,
+    "rootClass": "Generator_Small_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 10,
+      "Category": {
+        "raw": -15,
+        "objectName": "ItemCategory_Backpack",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 4,
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -38
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Battery",
+    "current": true,
+    "rootClass": "Battery_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 2000,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 4,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "Generator_Small_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 4,
+      "CatalogMesh": -44
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Power_Cells",
+    "current": true,
+    "rootClass": "Power_Cells_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 800,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 3,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "Generator_Small_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -40
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Oxygen_Tank_Small",
+    "current": true,
+    "rootClass": "Oxygen_Tank_Small_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 2000,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 2,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "TetherBundle_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -35
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Beacon",
+    "current": true,
+    "rootClass": "Beacon_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 250,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 2,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "LiquidCanister_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -36
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Filter",
+    "current": true,
+    "rootClass": "Filter_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 300,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 2,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "TetherBundle_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -40
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Augment_PrecisionBrush",
+    "current": true,
+    "rootClass": "Augment_PrecisionBrush_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -6,
+        "objectName": "Augment_PerformanceBoost_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -34
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Augment_BroadBrush",
+    "current": true,
+    "rootClass": "Augment_BroadBrush_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 6,
+      "BaseItemType": {
+        "raw": -6,
+        "objectName": "Augment_PerformanceBoost_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -34
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Augment_Inhibitor",
+    "current": true,
+    "rootClass": "Augment_Inhibitor_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 8,
+      "BaseItemType": {
+        "raw": -6,
+        "objectName": "Augment_PerformanceBoost_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -35
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Augment_FixedAlignment",
+    "current": true,
+    "rootClass": "Augment_FixedAlignment_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -6,
+        "objectName": "Augment_PerformanceBoost_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 4,
+      "CatalogMesh": -34
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Augment_PerformanceBoost",
+    "current": true,
+    "rootClass": "Augment_PerformanceBoost_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "Category": {
+        "raw": -13,
+        "objectName": "ItemCategory_Backpack",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 5,
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -33
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Seat_Medium",
+    "current": true,
+    "rootClass": "Seat_Medium_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 50,
+      "Category": {
+        "raw": -15,
+        "objectName": "ItemCategory_SmFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 8,
+      "CatalogMesh": -41
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/WorkLight",
+    "current": true,
+    "rootClass": "WorkLight_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 500,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 4,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "LiquidCanister_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -39
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/TerrainAnalyzer",
+    "current": true,
+    "rootClass": "TerrainAnalyzer_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 2000,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "ItemType_Camera_T1_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -36
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Smelter",
+    "current": true,
+    "rootClass": "Smelter_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 250,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 5,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "BreadboardPrinter_T3_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -54
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Winch",
+    "current": true,
+    "rootClass": "Winch_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 3750,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 11,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "Seat_Medium_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 4,
+      "CatalogMesh": -42
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/StorageRack_Medium",
+    "current": true,
+    "rootClass": "StorageRack_Medium_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 0,
+      "Category": {
+        "raw": -23,
+        "objectName": "ItemCategory_SmFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 7,
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -54
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/DrillHead",
+    "current": false,
+    "rootClass": "DrillHead_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Wind_Medium",
+    "current": true,
+    "rootClass": "Wind_Medium_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 2500,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -6,
+        "objectName": "Generator_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -45
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Battery_Large",
+    "current": true,
+    "rootClass": "Battery_Large_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 3750,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 4,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "Generator_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -44
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Dynamite",
+    "current": true,
+    "rootClass": "Dynamite_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 3750,
+      "Category": {
+        "raw": -17,
+        "objectName": "ItemCategory_Backpack",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 7,
+      "CatalogMesh": -36
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Generator",
+    "current": true,
+    "rootClass": "Generator_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 2000,
+      "Category": {
+        "raw": -18,
+        "objectName": "ItemCategory_SmFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 5,
+      "VariantType": "EItemVariantType::Engineer",
+      "CatalogMesh": -43
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Solar_Medium",
+    "current": true,
+    "rootClass": "Solar_Medium_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 2000,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "Generator_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -48
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Rover_Large",
+    "current": true,
+    "rootClass": "Rover_Large_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bCreativeSpawnPackaged": true,
+      "UnlockCost": 3750,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 8,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "RoverT2_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -65
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Printer_Vehicles",
+    "current": false,
+    "rootClass": "Printer_Vehicles_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/StorageRack_Large",
+    "current": true,
+    "rootClass": "StorageRack_Large_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 2000,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 3,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "LargeResourceCanister_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -40
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Dropship_IT",
+    "current": false,
+    "rootClass": "Dropship_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Seat_Large",
+    "current": true,
+    "rootClass": "Seat_Large_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 2000,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 9,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "RoverT2_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -49
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Crane_Large",
+    "current": true,
+    "rootClass": "Crane_Large_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 4500,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 10,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "RoverT2_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 4,
+      "CatalogMesh": -57
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Thruster",
+    "current": true,
+    "rootClass": "Thruster_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 3750,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 13,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "Thruster_Consumable_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -42
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/ResearchModule_Tier2",
+    "current": true,
+    "rootClass": "ResearchModule_Tier2_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 50,
+      "Category": {
+        "raw": -22,
+        "objectName": "ItemCategory_MedFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 1,
+      "CatalogMesh": -53
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Trade_Module",
+    "current": true,
+    "rootClass": "Trade_Module_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 2500,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 6,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "ResearchModule_Tier2_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -56
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/RoverT1",
+    "current": true,
+    "rootClass": "RoverT1_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bCreativeSpawnPackaged": true,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 7,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "Seat_Medium_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -59
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/RoverT2B",
+    "current": true,
+    "rootClass": "RoverT2B_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bCreativeSpawnPackaged": true,
+      "UnlockCost": 1500,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 6,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Seat_Medium_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -60
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Rover_XL",
+    "current": true,
+    "rootClass": "Rover_XL_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bCreativeSpawnPackaged": true,
+      "UnlockCost": 5000,
+      "Category": {
+        "raw": -25,
+        "objectName": "ItemCategory_LgFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 6,
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -73
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/RoverT2",
+    "current": true,
+    "rootClass": "RoverT2_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bCreativeSpawnPackaged": true,
+      "UnlockCost": 1500,
+      "Category": {
+        "raw": -20,
+        "objectName": "ItemCategory_MedFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 5,
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -61
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Shuttle",
+    "current": true,
+    "rootClass": "Shuttle_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 3750,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 1,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "Rover_XL_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -55
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Seat_Small_Cab",
+    "current": false,
+    "rootClass": "Seat_Small_Cab_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Shuttle_Large",
+    "current": true,
+    "rootClass": "Shuttle_Large_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 5000,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "Rover_XL_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 4,
+      "CatalogMesh": -59
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Minables/LiquidCanister",
+    "current": true,
+    "rootClass": "LiquidCanister_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 90,
+      "Category": {
+        "raw": -13,
+        "objectName": "ItemCategory_Backpack",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 3,
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -43
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/BreadboardPrinter_T1",
+    "current": true,
+    "rootClass": "BreadboardPrinter_T1_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 500,
+      "Category": {
+        "raw": -16,
+        "objectName": "ItemCategory_Backpack",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 1,
+      "CatalogMesh": -42
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/BreadboardPrinter_T2",
+    "current": true,
+    "rootClass": "BreadboardPrinter_T2_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "Category": {
+        "raw": -18,
+        "objectName": "ItemCategory_SmFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "CatalogMesh": -49
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/BreadboardPrinter_T3",
+    "current": true,
+    "rootClass": "BreadboardPrinter_T3_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "Category": {
+        "raw": -18,
+        "objectName": "ItemCategory_MedFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CatalogMesh": -54
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Breadboard_Tier2",
+    "current": true,
+    "rootClass": "Breadboard_Tier2_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 250,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 6,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Platform_Standard_T2x1_P4_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -60
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Breadboard_Tier3",
+    "current": true,
+    "rootClass": "Breadboard_Tier3_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 500,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 3,
+      "BaseItemType": {
+        "raw": -2,
+        "objectName": "Platform_Standard_T3x1_P4_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -47
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Transformer_Tier1",
+    "current": false,
+    "rootClass": "Transformer_Tier1_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/ExtenderBundle",
+    "current": true,
+    "rootClass": "ExtenderBundle_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 500,
+      "Category": {
+        "raw": -18,
+        "objectName": "ItemCategory_SmFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 4,
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -37
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Extender_Tier1",
+    "current": false,
+    "rootClass": "Extender_Tier1_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Fireworks",
+    "current": true,
+    "rootClass": "Fireworks_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 3750,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 9,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "Dynamite_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -37
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Splitter_3Way_IT",
+    "current": true,
+    "rootClass": "Splitter_3Way_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 4,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "ExtenderBundle_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -59
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Platform_Standard_T2x10_P4",
+    "current": true,
+    "rootClass": "Platform_Standard_T2x10_P4_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 3000,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -2,
+        "objectName": "Platform_Standard_T4x1_P8_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -45
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Platform_Standard_T2x1_P4",
+    "current": true,
+    "rootClass": "Platform_Standard_T2x1_P4_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 250,
+      "Category": {
+        "raw": -12,
+        "objectName": "ItemCategory_SmFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 6,
+      "VariantType": "EItemVariantType::Engineer",
+      "CatalogMesh": -43
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Platform_Standard_T3x1_P4",
+    "current": true,
+    "rootClass": "Platform_Standard_T3x1_P4_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 500,
+      "Category": {
+        "raw": -12,
+        "objectName": "ItemCategory_MedFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 3,
+      "VariantType": "EItemVariantType::Engineer",
+      "CatalogMesh": -42
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Platform_Standard_T3x1_T1x20_P4",
+    "current": true,
+    "rootClass": "Platform_Standard_T3x1_T1x20_P4_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -2,
+        "objectName": "Platform_Standard_T3x1_P4_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -53
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Platform_Standard_T4x1_P8",
+    "current": true,
+    "rootClass": "Platform_Standard_T4x1_P8_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 2000,
+      "Category": {
+        "raw": -19,
+        "objectName": "ItemCategory_LgFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 4,
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -56
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/StorageRack_XL",
+    "current": true,
+    "rootClass": "StorageRack_XL_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 2000,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 2,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "Platform_Standard_T1x64_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -43
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Shredder_T3",
+    "current": true,
+    "rootClass": "Shredder_T3_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 2500,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 7,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "ResearchModule_Tier2_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -49
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Shredder_T2",
+    "current": true,
+    "rootClass": "Shredder_T2_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 1250,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 6,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "BreadboardPrinter_T2_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -45
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Intermediates/Plastic",
+    "current": false,
+    "rootClass": "Plastic_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Rubber_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -42
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Intermediates/Glass",
+    "current": false,
+    "rootClass": "Glass_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Carbon_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -37
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Minables/Clay",
+    "current": false,
+    "rootClass": "Clay_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Compound_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -32
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Intermediates/Ceramic",
+    "current": false,
+    "rootClass": "Ceramic_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Carbon_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -37
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Minables/Sphalerite",
+    "current": false,
+    "rootClass": "Sphalerite_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -2,
+        "objectName": "Compound_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 10,
+      "CatalogMesh": -33
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Intermediates/Zinc",
+    "current": false,
+    "rootClass": "Zinc_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -2,
+        "objectName": "Carbon_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 5,
+      "CatalogMesh": -36
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Composites/Graphene",
+    "current": false,
+    "rootClass": "Graphene_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Rubber_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 4,
+      "CatalogMesh": -42
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Minables/Quartz",
+    "current": false,
+    "rootClass": "Quartz_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Compound_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 4,
+      "CatalogMesh": -34
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Composites/Silicone",
+    "current": false,
+    "rootClass": "Silicone_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Rubber_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 7,
+      "CatalogMesh": -47
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Composites/Rubber",
+    "current": false,
+    "rootClass": "Rubber_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "Category": {
+        "raw": -14,
+        "objectName": "ItemCategory_Organics",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 2,
+      "CatalogMesh": -39
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Composites/AluminumAlloy",
+    "current": false,
+    "rootClass": "AluminumAlloy_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "Rubber_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -42
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Composites/TungstenCarbide",
+    "current": false,
+    "rootClass": "TungstenCarbide_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Rubber_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -41
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Gases/Hydrogen",
+    "current": false,
+    "rootClass": "Hydrogen_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "Category": {
+        "raw": -12,
+        "objectName": "ItemCategory_Organics",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 3,
+      "CatalogMesh": -28
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Gases/Argon",
+    "current": false,
+    "rootClass": "Argon_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "Hydrogen_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Gases/Methane",
+    "current": false,
+    "rootClass": "Methane_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "Hydrogen_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Gases/Nitrogen",
+    "current": false,
+    "rootClass": "Nitrogen_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "Hydrogen_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Gases/Helium",
+    "current": false,
+    "rootClass": "Helium_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "Hydrogen_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 5,
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Gases/Sulfur",
+    "current": false,
+    "rootClass": "Sulfur_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "Hydrogen_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 4,
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Composites/GrapheneAlloy",
+    "current": false,
+    "rootClass": "GrapheneAlloy_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Composites/TitaniumAlloy",
+    "current": false,
+    "rootClass": "TitaniumAlloy_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "Rubber_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 10,
+      "CatalogMesh": -46
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Composites/ExplosivePowder",
+    "current": false,
+    "rootClass": "ExplosivePowder_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Rubber_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 8,
+      "CatalogMesh": -41
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Composites/NanoCarbonAlloy",
+    "current": false,
+    "rootClass": "NanocarbonAlloy_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Rubber_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 11,
+      "CatalogMesh": -45
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Composites/Diamond",
+    "current": false,
+    "rootClass": "Diamond_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "Rubber_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 5,
+      "CatalogMesh": -37
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/MineralExtractor",
+    "current": true,
+    "rootClass": "MineralExtractor_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 750,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 3,
+      "BaseItemType": {
+        "raw": -6,
+        "objectName": "BreadboardPrinter_T3_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -59
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/ResourceCombiner_IT",
+    "current": true,
+    "rootClass": "ResourceCombiner_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 1600,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "BreadboardPrinter_T3_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -61
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/AtmosphericCondenser",
+    "current": true,
+    "rootClass": "AtmosphericCondenser_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 2200,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 5,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "BreadboardPrinter_T3_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 4,
+      "CatalogMesh": -59
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Shuttle_T2_ThrusterSlot",
+    "current": true,
+    "rootClass": "Shuttle_T2_ThrusterSlot_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 1500,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 6,
+      "BaseItemType": {
+        "raw": -7,
+        "objectName": "Rover_XL_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -82
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Thruster_Consumable",
+    "current": true,
+    "rootClass": "Thruster_Consumable_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 500,
+      "Category": {
+        "raw": -14,
+        "objectName": "ItemCategory_SmFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 10,
+      "CatalogMesh": -39
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/RTG_T2",
+    "current": true,
+    "rootClass": "RTG_T2_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 12500,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 20,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Generator_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 4,
+      "CatalogMesh": -41
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Oxygenator_T2",
+    "current": true,
+    "rootClass": "Oxygenator_T2_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 1800,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "BreadboardPrinter_T2_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -40
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Solar_Array_T4",
+    "current": true,
+    "rootClass": "Solar_Array_T4_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 6000,
+      "Category": {
+        "raw": -26,
+        "objectName": "ItemCategory_LgFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 1,
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -63
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/DrillHead_T2_Strength_1",
+    "current": true,
+    "rootClass": "DrillHead_T2_Strength_1_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 2500,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 9,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Paver_T2_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -43
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/DrillHead_T2_Strength_2",
+    "current": true,
+    "rootClass": "DrillHead_T2_Strength_2_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 5000,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 12,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Paver_T2_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -42
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/DrillHead_T2_Strength_3",
+    "current": true,
+    "rootClass": "DrillHead_T2_Strength_3_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 7500,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 12,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Paver_T2_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -43
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Augment_HardTerrain_1",
+    "current": true,
+    "rootClass": "Augment_HardTerrain_1_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "Category": {
+        "raw": -14,
+        "objectName": "ItemCategory_Backpack",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 6,
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 5,
+      "CatalogMesh": -33
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Augment_HardTerrain_2",
+    "current": true,
+    "rootClass": "Augment_HardTerrain_2_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 2500,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 8,
+      "BaseItemType": {
+        "raw": -6,
+        "objectName": "Augment_HardTerrain_1_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -33
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Augment_HardTerrain_3",
+    "current": true,
+    "rootClass": "Augment_HardTerrain_3_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 3750,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 8,
+      "BaseItemType": {
+        "raw": -6,
+        "objectName": "Augment_HardTerrain_1_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -35
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Repackager_T1",
+    "current": true,
+    "rootClass": "Repackager_T1_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "Category": {
+        "raw": -14,
+        "objectName": "ItemCategory_Backpack",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 13,
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -38
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Oxygenator_T1",
+    "current": true,
+    "rootClass": "Oxygenator_T1_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 10000,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 50,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "TetherBundle_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -37
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/DeployableLandingPad",
+    "current": true,
+    "rootClass": "DeployableLandingPad_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 750,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 3,
+      "BaseItemType": {
+        "raw": -6,
+        "objectName": "Rover_XL_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -62
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Shelter_T4",
+    "current": true,
+    "rootClass": "Shelter_T4_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bCreativeSpawnPackaged": true,
+      "UnlockCost": 4000,
+      "Category": {
+        "raw": -18,
+        "objectName": "ItemCategory_LgFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CatalogMesh": -55
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Shredder_T4",
+    "current": true,
+    "rootClass": "Shredder_T4_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 5000,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 7,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "Shelter_T4_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 4,
+      "CatalogMesh": -48
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Platform_Standard_T4x1_T3x2_P4",
+    "current": true,
+    "rootClass": "Platform_Standard_T4x1_T3x2_P4_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 2000,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 4,
+      "BaseItemType": {
+        "raw": -2,
+        "objectName": "Platform_Standard_T4x1_P8_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -51
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Object_Ball_Beach_LargeA_IT",
+    "current": true,
+    "rootClass": "Object_Ball_Beach_LargeA_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 4500,
+      "Category": {
+        "raw": -13,
+        "objectName": "ItemCategory_MedFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 8,
+      "CatalogMesh": -37
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Object_Ball_Beach_LargeB_IT",
+    "current": false,
+    "rootClass": "Object_Ball_Beach_LargeB_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "Category": {
+        "raw": -13,
+        "objectName": "ItemCategory_Discovery",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 5,
+      "CatalogMesh": -37
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Storage_Tall_T2_T1x24_IT",
+    "current": true,
+    "rootClass": "Storage_Tall_T2_T1x24_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 3000,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 3,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "StorageRack_Medium_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -37
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Storage_Tall_T2_T1x3_IT",
+    "current": true,
+    "rootClass": "Storage_Tall_T2_T1x3_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 400,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 3,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "StorageRack_Medium_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -38
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/FloodLight_IT",
+    "current": true,
+    "rootClass": "FloodLight_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 2000,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 8,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "LiquidCanister_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 4,
+      "CatalogMesh": -40
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Platform_Standard_T2x1_P3_IT",
+    "current": true,
+    "rootClass": "Platform_Standard_T2x1_P3_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 400,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -2,
+        "objectName": "Platform_Standard_T2x1_P4_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -41
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Platform_Tall_T2x1_T1x4_P3_IT",
+    "current": true,
+    "rootClass": "Platform_Tall_T2x1_T1x4_P3_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 750,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -2,
+        "objectName": "Platform_Standard_T2x1_P4_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -45
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Platform_Net_T2x6_T1x1_P4_IT",
+    "current": true,
+    "rootClass": "Platform_Net_T2x6_T1x1_P4_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 4,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Platform_Arch_t1x6_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -54
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/ConsumableJumpjet_IT",
+    "current": true,
+    "rootClass": "ConsumableJumpjet_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 5000,
+      "Category": {
+        "raw": -14,
+        "objectName": "ItemCategory_Backpack",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 9,
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -36
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/HydrazineJetpack_IT",
+    "current": true,
+    "rootClass": "HydrazineJetpack_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 15000,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 50,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "ConsumableJumpjet_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -37
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Storage_Tall_T3_T2x8_IT",
+    "current": true,
+    "rootClass": "Storage_Tall_T3_T2x8_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 5000,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "LargeResourceCanister_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 4,
+      "CatalogMesh": -39
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Storage_Tall_T3_T2x12_IT",
+    "current": true,
+    "rootClass": "Storage_Tall_T3_T2x12_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 7500,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "LargeResourceCanister_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 5,
+      "CatalogMesh": -34
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Platform_T_T2x2_IT",
+    "current": true,
+    "rootClass": "Platform_T_T2x2_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 400,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -2,
+        "objectName": "Platform_Standard_T2x1_P4_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 4,
+      "CatalogMesh": -40
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Platform_T_T3x2_IT",
+    "current": true,
+    "rootClass": "Platform_T_T3x2_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Platform_Standard_T3x1_P4_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -44
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Platform_Ring_t1x6_p2",
+    "current": true,
+    "rootClass": "Platform_Ring_t1x6_p2_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 750,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 6,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Storage_Ring_T2_T1x6_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -66
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Platform_Ring_t1x6_p4",
+    "current": true,
+    "rootClass": "Platform_Ring_t1x6_p4_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 750,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 6,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Storage_Ring_T2_T1x6_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -66
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Platform_Arch_t2x3_t1x3_p2",
+    "current": true,
+    "rootClass": "Platform_Arch_t2x3_t1x3_p2_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 1,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Platform_Arch_t1x6_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -68
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/platfrom_curve_t3x2_t2x1_P4_IT",
+    "current": true,
+    "rootClass": "Platfrom_Curve_T3x2_T2x1_P4_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 2000,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -2,
+        "objectName": "Platform_Standard_T4x1_P8_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -58
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Platfrom_Curve_T3x1P4_IT",
+    "current": true,
+    "rootClass": "Platfrom_Curve_T3x1P4_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -2,
+        "objectName": "Platform_Standard_T3x1_P4_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 4,
+      "CatalogMesh": -57
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Storage_Ring_T2_T1x6",
+    "current": true,
+    "rootClass": "Storage_Ring_T2_T1x6_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 500,
+      "Category": {
+        "raw": -20,
+        "objectName": "ItemCategory_LgFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 3,
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 4,
+      "CatalogMesh": -46
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Fireworks/ItemType_Firework_Rocket_Base_Green",
+    "current": false,
+    "rootClass": "ItemType_Firework_Rocket_Base_Green_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 9,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "ItemType_Firework_Rocket_Base_Red_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -33
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Fireworks/ItemType_Firework_Rocket_Base_Orange",
+    "current": false,
+    "rootClass": "ItemType_Firework_Rocket_Base_Orange_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 9,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "ItemType_Firework_Rocket_Base_Red_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -33
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Fireworks/ItemType_Firework_Rocket_Base_Red",
+    "current": false,
+    "rootClass": "ItemType_Firework_Rocket_Base_Red_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "Category": {
+        "raw": -12,
+        "objectName": "ItemCategory_Discovery",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 4,
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Fireworks/ItemType_Firework_Rocket_Base_Teal",
+    "current": false,
+    "rootClass": "ItemType_Firework_Rocket_Base_Teal_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 9,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "ItemType_Firework_Rocket_Base_Red_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 5,
+      "CatalogMesh": -33
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Fireworks/ItemType_Firework_Rocket_Base_Violet",
+    "current": false,
+    "rootClass": "ItemType_Firework_Rocket_Base_Violet_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 9,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "ItemType_Firework_Rocket_Base_Red_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 6,
+      "CatalogMesh": -33
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Fireworks/ItemType_Firework_Rocket_Base_Yellow",
+    "current": false,
+    "rootClass": "ItemType_Firework_Rocket_Base_Yellow_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 9,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "ItemType_Firework_Rocket_Base_Red_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -33
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Fireworks/ItemType_Firework_Rocket_Base_Blue",
+    "current": false,
+    "rootClass": "ItemType_Firework_Rocket_Base_Blue_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 9,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "ItemType_Firework_Rocket_Base_Red_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 4,
+      "CatalogMesh": -33
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/ItemType_Glowstick_Bundle",
+    "current": true,
+    "rootClass": "ItemType_Glowstick_Bundle_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 350,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 9,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "LiquidCanister_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -41
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/ItemType_Glowstick_Single",
+    "current": false,
+    "rootClass": "ItemType_Glowstick_Single_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/ItemType_Camera_T1",
+    "current": false,
+    "rootClass": "ItemType_Camera_T1_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 2500,
+      "Category": {
+        "raw": -16,
+        "objectName": "ItemCategory_Backpack",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 8,
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -38
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Shelter_T2_IT",
+    "current": true,
+    "rootClass": "Shelter_T2_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bCreativeSpawnPackaged": true,
+      "UnlockCost": 8000,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 1,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "BreadboardPrinter_T2_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -58
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Platform_Standard_T1x64",
+    "current": true,
+    "rootClass": "Platform_Standard_T1x64_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 3000,
+      "Category": {
+        "raw": -18,
+        "objectName": "ItemCategory_LgFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 5,
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -55
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Collectibles/EXO_Chesspiece_IT",
+    "current": true,
+    "rootClass": "EXO_Chesspiece_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 3000,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 12,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "ItemType_Camera_T1_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -36
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/ItemType_Scanner_Probe",
+    "current": true,
+    "rootClass": "ItemType_Scanner_Probe_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 4000,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 10,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "ItemType_Camera_T1_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 4,
+      "CatalogMesh": -38
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Horn_T1-01_IT",
+    "current": true,
+    "rootClass": "Horn_T1-01_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 14,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "ItemType_Camera_T1_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -35
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Horn_T2-01_IT",
+    "current": true,
+    "rootClass": "Horn_T2-01_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 2000,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 11,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Seat_Medium_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -41
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Horn_T3-01_IT",
+    "current": true,
+    "rootClass": "Horn_T3-01_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 4000,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 12,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "RoverT2_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 5,
+      "CatalogMesh": -44
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Paver_T2_IT",
+    "current": true,
+    "rootClass": "Paver_T2_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 5000,
+      "Category": {
+        "raw": -16,
+        "objectName": "ItemCategory_SmFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 9,
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -44
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/LiquidCanister_T2_IT",
+    "current": true,
+    "rootClass": "LiquidCanister_T2_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 2500,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 2,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "AutoCraneMedium_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -64
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/LodAnchorPost",
+    "current": false,
+    "rootClass": "LodAnchorPost_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "Category": {
+        "raw": -15,
+        "objectName": "ItemCategory_Backpack",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CatalogMesh": -34
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/CheatPlinthBackpackPrinter",
+    "current": false,
+    "rootClass": "CheatPlinthBackpackPrinter_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "LodAnchorPost_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -29
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/CheatPlinthT1Printer",
+    "current": false,
+    "rootClass": "CheatPlinthT1Printer_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "LodAnchorPost_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -27
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/CheatPlinthT2Printer",
+    "current": false,
+    "rootClass": "CheatPlinthT2Printer_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "LodAnchorPost_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 4,
+      "CatalogMesh": -28
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/CheatPlinthT3Printer",
+    "current": false,
+    "rootClass": "CheatPlinthT3Printer_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "LodAnchorPost_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 5,
+      "CatalogMesh": -27
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/IngredientPlinth",
+    "current": false,
+    "rootClass": "IngredientPlinth_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "LodAnchorPost_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 6,
+      "CatalogMesh": -29
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Researchables/ItemType_Researchable_EXO_High_01",
+    "current": false,
+    "rootClass": "ItemType_Researchable_EXO_High_01_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "Category": {
+        "raw": -11,
+        "objectName": "ItemCategory_Discovery",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 2,
+      "CatalogMesh": -28
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Researchables/ItemType_Researchable_EXO_Med_01",
+    "current": false,
+    "rootClass": "ItemType_Researchable_EXO_Med_01_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "ItemType_Researchable_EXO_High_01_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Researchables/ItemType_Researchable_EXO_Low_01",
+    "current": false,
+    "rootClass": "ItemType_Researchable_EXO_Low_01_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "ItemType_Researchable_EXO_High_01_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ResearchItems/Exo/EXO_Static/ItemType_T2_Research_Item_EXO_01",
+    "current": false,
+    "rootClass": "ItemType_T2_Research_Item_EXO_01_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "Category": {
+        "raw": -11,
+        "objectName": "ItemCategory_Discovery",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 3,
+      "CatalogMesh": -30
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ResearchItems/Exo/EXO_Static/ItemType_T2_Research_Item_EXO_02",
+    "current": false,
+    "rootClass": "ItemType_T2_Research_Item_EXO_02_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "ItemType_T2_Research_Item_EXO_01_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "CatalogMesh": -33
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ResearchItems/Exo/EXO_Static/ItemType_T2_Research_Item_EXO_03",
+    "current": false,
+    "rootClass": "ItemType_T2_Research_Item_EXO_03_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "ItemType_T2_Research_Item_EXO_01_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -33
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ResearchItems/Exo/EXO_Static/ItemType_T2_Research_Item_EXO_04",
+    "current": false,
+    "rootClass": "ItemType_T2_Research_Item_EXO_04_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "ItemType_T2_Research_Item_EXO_01_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -33
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ResearchItems/Exo/EXO_Static/ItemType_T2_Research_Item_EXO_05",
+    "current": false,
+    "rootClass": "ItemType_T2_Research_Item_EXO_05_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "ItemType_T2_Research_Item_EXO_01_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 4,
+      "CatalogMesh": -33
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Seeds/ItemType_Seed_Bouncer_Lily_01",
+    "current": false,
+    "rootClass": "ItemType_Seed_Bouncer_Lily_01_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "Category": {
+        "raw": -10,
+        "objectName": "ItemCategory_Organics",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 5,
+      "CatalogMesh": -27
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Seeds/ItemType_Seed_Bouncer_Lily_02",
+    "current": false,
+    "rootClass": "ItemType_Seed_Bouncer_Lily_02_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "ItemType_Seed_Bouncer_Lily_01_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -30
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Seeds/ItemType_Seed_Bouncer_Lily_03",
+    "current": false,
+    "rootClass": "ItemType_Seed_Bouncer_Lily_03_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "ItemType_Seed_Bouncer_Lily_01_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -30
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Seeds/ItemType_Seed_Bouncer_Tongue_01",
+    "current": false,
+    "rootClass": "ItemType_Seed_Bouncer_Tongue_01_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "ItemType_Seed_Bouncer_Lily_01_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -30
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Seeds/ItemType_Seed_Bouncer_Vines_01",
+    "current": false,
+    "rootClass": "ItemType_Seed_Bouncer_Vines_01_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "ItemType_Seed_Bouncer_Lily_01_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 4,
+      "CatalogMesh": -30
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Seeds/ItemType_Seed_Harmless_ExplodeLobber",
+    "current": false,
+    "rootClass": "ItemType_Seed_Harmless_ExplodeLobber_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "ItemType_Seed_Harmless_ExplodeShooter_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -32
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Seeds/ItemType_Seed_Harmless_ExplodeShooter",
+    "current": false,
+    "rootClass": "ItemType_Seed_Harmless_ExplodeShooter_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "Category": {
+        "raw": -10,
+        "objectName": "ItemCategory_Organics",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 6,
+      "CatalogMesh": -27
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Seeds/ItemType_Seed_Harmless_Gasbag",
+    "current": false,
+    "rootClass": "ItemType_Seed_Harmless_Gasbag_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "Category": {
+        "raw": -10,
+        "objectName": "ItemCategory_Organics",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 7,
+      "CatalogMesh": -27
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Seeds/ItemType_Seed_Harmless_Lobber",
+    "current": false,
+    "rootClass": "ItemType_Seed_Harmless_Lobber_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "ItemType_Seed_Harmless_ExplodeShooter_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -32
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Seeds/ItemType_Seed_Harmless_ProxPopper",
+    "current": false,
+    "rootClass": "ItemType_Seed_Harmless_ProxPopper_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "Category": {
+        "raw": -10,
+        "objectName": "ItemCategory_Organics",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 9,
+      "CatalogMesh": -27
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Seeds/ItemType_Seed_Harmless_Shooter",
+    "current": false,
+    "rootClass": "ItemType_Seed_Harmless_Shooter_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "ItemType_Seed_Harmless_ExplodeShooter_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -30
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Seeds/ItemType_Seed_Harmless_Spewer01",
+    "current": false,
+    "rootClass": "ItemType_Seed_Harmless_Spewer01_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "ItemType_Seed_Harmless_Gasbag_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -32
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Seeds/ItemType_Seed_Harmless_Spewer02",
+    "current": false,
+    "rootClass": "ItemType_Seed_Harmless_Spewer02_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "ItemType_Seed_Harmless_Gasbag_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -32
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Seeds/ItemType_Seed_Knocker_Flower_01",
+    "current": false,
+    "rootClass": "ItemType_Seed_Knocker_Flower_01_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "Category": {
+        "raw": -10,
+        "objectName": "ItemCategory_Organics",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 8,
+      "CatalogMesh": -27
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Seeds/ItemType_Seed_Knocker_Whoop_01",
+    "current": false,
+    "rootClass": "ItemType_Seed_Knocker_Whoop_01_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "ItemType_Seed_Bouncer_Lily_01_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 5,
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Seeds/ItemType_Seed_Popper_01",
+    "current": false,
+    "rootClass": "ItemType_Seed_Popper_01_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "ItemType_Seed_Harmless_ProxPopper_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -30
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Seeds/ItemType_Seed_Spiker_01",
+    "current": false,
+    "rootClass": "ItemType_Seed_Spiker_01_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "ItemType_Seed_Knocker_Flower_01_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -34
+    }
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/Pumpkins/Pumpkin_Mega_IT",
+    "current": false,
+    "rootClass": "Pumpkin_Mega_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/Pumpkins/Pumpkin_Offspring_01_IT",
+    "current": false,
+    "rootClass": "Pumpkin_Offspring_01_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/Pumpkins/Pumpkin_Offspring_01_ColorVar4_IT",
+    "current": false,
+    "rootClass": "Pumpkin_Offspring_01_ColorVar4_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/Pumpkins/Pumpkin_Offspring_02_IT",
+    "current": false,
+    "rootClass": "Pumpkin_Offspring_02_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/Pumpkins/Pumpkin_Offspring_03_IT",
+    "current": false,
+    "rootClass": "Pumpkin_Offspring_03_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/Pumpkins/Pumpkin_Offspring_04_IT",
+    "current": false,
+    "rootClass": "Pumpkin_Offspring_04_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/Pumpkins/Pumpkin_Parent_IT",
+    "current": false,
+    "rootClass": "Pumpkin_Parent_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/Pumpkins/Pumpkin_Research_IT",
+    "current": false,
+    "rootClass": "Pumpkin_Research_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/Pumpkins/Pumpkin_Seed_Mega_IT",
+    "current": false,
+    "rootClass": "Pumpkin_Seed_Mega_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/Pumpkins/Pumpkin_Seed_Offspring_01_IT",
+    "current": false,
+    "rootClass": "Pumpkin_Seed_Offspring_01_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/Pumpkins/Pumpkin_Seed_Offspring_02_IT",
+    "current": false,
+    "rootClass": "Pumpkin_Seed_Offspring_02_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/Pumpkins/Pumpkin_Seed_Offspring_03_IT",
+    "current": false,
+    "rootClass": "Pumpkin_Seed_Offspring_03_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/Pumpkins/Pumpkin_Seed_Offspring_04_IT",
+    "current": false,
+    "rootClass": "Pumpkin_Seed_Offspring_04_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/ItemType_ExoRequestModule",
+    "current": true,
+    "rootClass": "ItemType_ExoRequestModule_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "ResearchModule_Tier2_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -54
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/HolidayLTE_2019/Holiday_Block1_IT",
+    "current": false,
+    "rootClass": "Holiday_Block1_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/HolidayLTE_2019/Holiday_Robot1_IT",
+    "current": false,
+    "rootClass": "Holiday_Robot1_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/HolidayLTE_2019/Holiday_Robot2_IT",
+    "current": false,
+    "rootClass": "Holiday_Robot2_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/HolidayLTE_2019/Holiday_ShippingContainer1_IT",
+    "current": false,
+    "rootClass": "Holiday_ShippingContainer1_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/HolidayLTE_2019/Holiday_ShippingContainer2_IT",
+    "current": false,
+    "rootClass": "Holiday_ShippingContainer2_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/HolidayLTE_2019/Holiday_Star1_IT",
+    "current": false,
+    "rootClass": "Holiday_Star1_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/HolidayLTE_2019/Holiday_Debris1_IT",
+    "current": false,
+    "rootClass": "Holiday_Debris1_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/HolidayLTE_2019/Holiday_Debris2_IT",
+    "current": false,
+    "rootClass": "Holiday_Debris2_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/HolidayLTE_2019/Holiday_Debris3_IT",
+    "current": false,
+    "rootClass": "Holiday_Debris3_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/HolidayLTE_2019/Holiday_Debris4_IT",
+    "current": false,
+    "rootClass": "Holiday_Debris4_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/HolidayLTE_2019/Holiday_Debris5_IT",
+    "current": false,
+    "rootClass": "Holiday_Debris5_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/PackagedItem_HolidayGift_Common_IT",
+    "current": false,
+    "rootClass": "PackagedItem_HolidayGift_Common_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/PackagedItem_HolidayGift_Rare_IT",
+    "current": false,
+    "rootClass": "PackagedItem_HolidayGift_Rare_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/PackagedItem_HolidayGift_Uncommon_IT",
+    "current": false,
+    "rootClass": "PackagedItem_HolidayGift_Uncommon_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/LevelingBlock",
+    "current": true,
+    "rootClass": "LevelingBlock_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 500,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "BreadboardPrinter_T1_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -37
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Actuators/Actuator_Button_IT",
+    "current": true,
+    "rootClass": "Actuator_Button_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 300,
+      "Category": {
+        "raw": -15,
+        "objectName": "ItemCategory_SmFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 3,
+      "CatalogMesh": -35
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Actuators/Actuator_Timer_IT",
+    "current": true,
+    "rootClass": "Actuator_Timer_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -9,
+        "objectName": "Actuator_Button_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -46
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Actuators/Actuator_Counter_IT",
+    "current": true,
+    "rootClass": "Actuator_Counter_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -9,
+        "objectName": "Actuator_Button_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -46
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Actuators/Actuator_Power_IT",
+    "current": true,
+    "rootClass": "Actuator_Power_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 500,
+      "Category": {
+        "raw": -16,
+        "objectName": "ItemCategory_SmFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 2,
+      "CatalogMesh": -40
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Actuators/Actuator_Storage_IT",
+    "current": true,
+    "rootClass": "Actuator_Storage_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 750,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -6,
+        "objectName": "Actuator_Power_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -39
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Actuators/Actuator_Battery_IT",
+    "current": true,
+    "rootClass": "Actuator_Battery_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 750,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -6,
+        "objectName": "Actuator_Power_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -39
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/ResourceExtractorLarge_IT",
+    "current": true,
+    "rootClass": "ResourceExtractorLarge_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 7500,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -6,
+        "objectName": "Shelter_T4_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -65
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/AutoCraneMedium_IT",
+    "current": true,
+    "rootClass": "AutoCraneMedium_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 1500,
+      "Category": {
+        "raw": -22,
+        "objectName": "ItemCategory_SmFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 1,
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -46
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/MediumResourceCanister_IT",
+    "current": true,
+    "rootClass": "MediumResourceCanister_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 2000,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 2,
+      "BaseItemType": {
+        "raw": -18,
+        "objectName": "AutoCraneMedium_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -452
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/LargeResourceCanister_IT",
+    "current": true,
+    "rootClass": "LargeResourceCanister_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 5000,
+      "Category": {
+        "raw": -124,
+        "objectName": "ItemCategory_MedFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 4,
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -447
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/MediumGasCanister_IT",
+    "current": true,
+    "rootClass": "MediumGasCanister_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 4000,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 2,
+      "BaseItemType": {
+        "raw": -9,
+        "objectName": "AutoCraneMedium_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -97
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Researchables/ItemType_Researchable_EXO_High_1000",
+    "current": false,
+    "rootClass": "ItemType_Researchable_EXO_High_1000_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Storage_rack_T2_T1x15_a1x16_IT",
+    "current": true,
+    "rootClass": "Storage_rack_T2_T1x15_a1x16_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 2000,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 3,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "LargeResourceCanister_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 6,
+      "CatalogMesh": -50
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Power_Items/PowerSwitch_IT",
+    "current": true,
+    "rootClass": "PowerSwitch_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 750,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "ExtenderBundle_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -41
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Platform_Arch_t1x6_IT",
+    "current": true,
+    "rootClass": "Platform_Arch_t1x6_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 750,
+      "Category": {
+        "raw": -22,
+        "objectName": "ItemCategory_LgFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 2,
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -61
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Platform_Ring_t2x3_t1x3_p3_IT",
+    "current": true,
+    "rootClass": "Platform_Ring_t2x3_t1x3_p3_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 750,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 6,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Storage_Ring_T2_T1x6_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -71
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Platform_Ring_t2x6_t1x6_p3_IT",
+    "current": true,
+    "rootClass": "Platform_Ring_t2x6_t1x6_p3_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 6,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Storage_Ring_T2_T1x6_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 4,
+      "CatalogMesh": -75
+    }
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2020_LTE_Halloween/Shelter_T4_Cosmetic_A_IT",
+    "current": false,
+    "rootClass": "Shelter_T4_Cosmetic_A_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bCreativeSpawnPackaged": true,
+      "bPlayFabAccountBound": true,
+      "bHiddenUntilUnlocked": true,
+      "UnlockCost": 0,
+      "Category": {
+        "raw": -22,
+        "objectName": "ItemCategory_LgFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 8,
+      "CatalogMesh": -66
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/PackagedItem_T2_Cosmetic_ShelterA",
+    "current": false,
+    "rootClass": "PackagedItem_T2_Cosmetic_ShelterA_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Platform_Long_T2x2_P6_IT",
+    "current": true,
+    "rootClass": "Platform_Long_T2x2_P6_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 500,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -2,
+        "objectName": "Platform_Standard_T3x1_P4_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 5,
+      "CatalogMesh": -54
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Platform_Long_T3x1_T2x2_P4_IT",
+    "current": true,
+    "rootClass": "Platform_Long_T3x1_T2x2_P4_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 750,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -2,
+        "objectName": "Platform_Standard_T4x1_P8_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 4,
+      "CatalogMesh": -55
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/RTG_T1_IT",
+    "current": false,
+    "rootClass": "RTG_T1_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 25000,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 20,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "LodAnchorPost_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -38
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Solar_Large_IT",
+    "current": true,
+    "rootClass": "Solar_Large_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 4000,
+      "Category": {
+        "raw": -19,
+        "objectName": "ItemCategory_MedFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 2,
+      "VariationSequenceNumber": 4,
+      "CatalogMesh": -51
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Wind_Large_IT",
+    "current": true,
+    "rootClass": "Wind_Large_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 3500,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -9,
+        "objectName": "Solar_Large_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -49
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Wind_XL_IT",
+    "current": true,
+    "rootClass": "Wind_XL_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 4500,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 100,
+      "BaseItemType": {
+        "raw": -8,
+        "objectName": "Solar_Array_T4_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -65
+    }
+  },
+  {
+    "gamePath": "/Game/Vehicles/VTOL/VTOL_IT",
+    "current": true,
+    "rootClass": "VTOL_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bHiddenUntilUnlocked": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "RoverT2_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -70
+    }
+  },
+  {
+    "gamePath": "/Game/Vehicles/Hoverboard_IT",
+    "current": true,
+    "rootClass": "Hoverboard_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bHiddenUntilUnlocked": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 9,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "ConsumableJumpjet_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -42
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Actuators/Actuator_Proximity_IT",
+    "current": true,
+    "rootClass": "Actuator_Proximity_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 700,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 3,
+      "BaseItemType": {
+        "raw": -8,
+        "objectName": "Actuator_Button_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -38
+    }
+  },
+  {
+    "gamePath": "/Game/Items/Snails/TerrariumSnail_Sylva_IT",
+    "current": false,
+    "rootClass": "TerrariumSnail_Sylva_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "Category": {
+        "raw": -11,
+        "objectName": "ItemCategory_Discovery",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CatalogMesh": -29
+    }
+  },
+  {
+    "gamePath": "/Game/Items/Snails/TerrariumSnail_Desolo_IT",
+    "current": false,
+    "rootClass": "TerrariumSnail_Desolo_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 10,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "TerrariumSnail_Sylva_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -30
+    }
+  },
+  {
+    "gamePath": "/Game/Items/Snails/TerrariumSnail_Calidor_IT",
+    "current": false,
+    "rootClass": "TerrariumSnail_Calidor_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 10,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "TerrariumSnail_Sylva_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/Items/Snails/TerrariumSnail_Vesania_IT",
+    "current": false,
+    "rootClass": "TerrariumSnail_Vesania_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 10,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "TerrariumSnail_Sylva_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -30
+    }
+  },
+  {
+    "gamePath": "/Game/Items/Snails/TerrariumSnail_Novus_IT",
+    "current": false,
+    "rootClass": "TerrariumSnail_Novus_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 10,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "TerrariumSnail_Sylva_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 4,
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/Items/Snails/TerrariumSnail_Glacio_IT",
+    "current": false,
+    "rootClass": "TerrariumSnail_Glacio_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 10,
+      "BaseItemType": {
+        "raw": -6,
+        "objectName": "TerrariumSnail_Sylva_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 5,
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/Items/Snails/TerrariumSnail_Atrox_IT",
+    "current": false,
+    "rootClass": "TerrariumSnail_Atrox_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 10,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "TerrariumSnail_Sylva_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 6,
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/Items/Snails/ShellSnail_Sylva_IT",
+    "current": false,
+    "rootClass": "ShellSnail_Sylva_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "Category": {
+        "raw": -11,
+        "objectName": "ItemCategory_Discovery",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 1,
+      "CatalogMesh": -28
+    }
+  },
+  {
+    "gamePath": "/Game/Items/Snails/ShellSnail_Desolo_IT",
+    "current": false,
+    "rootClass": "ShellSnail_Desolo_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "ShellSnail_Sylva_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/Items/Snails/ShellSnail_Calidor_IT",
+    "current": false,
+    "rootClass": "ShellSnail_Calidor_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "ShellSnail_Sylva_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/Items/Snails/ShellSnail_Vesania_IT",
+    "current": false,
+    "rootClass": "ShellSnail_Vesania_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "ShellSnail_Sylva_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/Items/Snails/ShellSnail_Novus_IT",
+    "current": false,
+    "rootClass": "ShellSnail_Novus_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "ShellSnail_Sylva_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 4,
+      "CatalogMesh": -32
+    }
+  },
+  {
+    "gamePath": "/Game/Items/Snails/ShellSnail_Glacio_IT",
+    "current": false,
+    "rootClass": "ShellSnail_Glacio_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "ShellSnail_Sylva_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 5,
+      "CatalogMesh": -32
+    }
+  },
+  {
+    "gamePath": "/Game/Items/Snails/ShellSnail_Atrox_IT",
+    "current": false,
+    "rootClass": "ShellSnail_Atrox_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "ShellSnail_Sylva_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 6,
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2020_LTE_Halloween/ItemConverter_2020_LTE_Halloween_IT",
+    "current": false,
+    "rootClass": "ItemConverter_2020_LTE_Halloween_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2021_LTE_Halloween/ItemConverter_2021_LTE_Halloween_IT_ColorVar1",
+    "current": false,
+    "rootClass": "ItemConverter_2021_LTE_Halloween_IT_ColorVar1_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2021_LTE_Halloween/ItemConverter_2021_LTE_Halloween_IT_ColorVar2",
+    "current": false,
+    "rootClass": "ItemConverter_2021_LTE_Halloween_IT_ColorVar2_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2020_LTE_Halloween/Platform_2020_LTE_Halloween_T3x1_P4_IT",
+    "current": false,
+    "rootClass": "Platform_2020_LTE_Halloween_T3x1_P4_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2020_LTE_Halloween/Platform_2020_LTE_Halloween_T3x1_P4_ColorVar0_IT",
+    "current": false,
+    "rootClass": "Platform_2020_LTE_Halloween_T3x1_P4_ColorVar0_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2021_LTE_Halloween/Platform_2021_LTE_Halloween_T3x1_P4_ColorVar1_IT",
+    "current": false,
+    "rootClass": "Platform_2021_LTE_Halloween_T3x1_P4_ColorVar1_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2021_LTE_Halloween/Platform_2021_LTE_Halloween_T3x1_P4_ColorVar2_IT",
+    "current": false,
+    "rootClass": "Platform_2021_LTE_Halloween_T3x1_P4_ColorVar2_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Limited/Holiday/Holiday_Bauble1_IT",
+    "current": false,
+    "rootClass": "Holiday_Bauble1_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Limited/Holiday/Holiday_Figurine1_IT",
+    "current": false,
+    "rootClass": "Holiday_Figurine1_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Vehicles/Rails/RailCar_ItemType",
+    "current": true,
+    "rootClass": "RailCar_ItemType_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 1500,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -8,
+        "objectName": "RailCar_Engine_ItemType_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -53
+    }
+  },
+  {
+    "gamePath": "/Game/Vehicles/Rails/RailCar_Engine_ItemType",
+    "current": true,
+    "rootClass": "RailCar_Engine_ItemType_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "Category": {
+        "raw": -16,
+        "objectName": "ItemCategory_MedFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 6,
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -48
+    }
+  },
+  {
+    "gamePath": "/Game/Vehicles/Rails/RailCar_Engine_Personal_ItemType",
+    "current": false,
+    "rootClass": "RailCar_Engine_Personal_ItemType_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 1500,
+      "Category": {
+        "raw": -15,
+        "objectName": "ItemCategory_MedFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 7,
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -45
+    }
+  },
+  {
+    "gamePath": "/Game/Vehicles/Rails/RailPost_ShortBundle_ItemType",
+    "current": true,
+    "rootClass": "RailPost_ShortBundle_ItemType_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 750,
+      "Category": {
+        "raw": -14,
+        "objectName": "ItemCategory_SmFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 11,
+      "CatalogMesh": -40
+    }
+  },
+  {
+    "gamePath": "/Game/Vehicles/Rails/RailPost_Short_ItemType",
+    "current": false,
+    "rootClass": "RailPost_Short_ItemType_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Vehicles/Rails/RailPost_Junction_ItemType",
+    "current": true,
+    "rootClass": "RailPost_Junction_ItemType_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Vehicles/Rails/RailPost_JunctionBundle_ItemType",
+    "current": true,
+    "rootClass": "RailPost_JunctionBundle_ItemType_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 11,
+      "BaseItemType": {
+        "raw": -6,
+        "objectName": "RailPost_ShortBundle_ItemType_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -38
+    }
+  },
+  {
+    "gamePath": "/Game/Vehicles/Rails/RailPost_Tall_ItemType",
+    "current": false,
+    "rootClass": "RailPost_Tall_ItemType_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Vehicles/Rails/RailPost_TallBundle_ItemType",
+    "current": true,
+    "rootClass": "RailPost_TallBundle_ItemType_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 750,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 11,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "RailPost_ShortBundle_ItemType_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -43
+    }
+  },
+  {
+    "gamePath": "/Game/Vehicles/Rails/RailPost_Station_ItemType",
+    "current": true,
+    "rootClass": "RailPost_Station_ItemType_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 2500,
+      "Category": {
+        "raw": -27,
+        "objectName": "ItemCategory_LgFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 7,
+      "VariantType": "EItemVariantType::Engineer",
+      "CatalogMesh": -64
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/SmelterSmall",
+    "current": false,
+    "rootClass": "SmelterSmall_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 15000,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -6,
+        "objectName": "LodAnchorPost_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -41
+    }
+  },
+  {
+    "gamePath": "/Game/Vehicles/GravitySphere/GravitySphere_Large_IT",
+    "current": false,
+    "rootClass": "GravitySphere_Large_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "Category": {
+        "raw": -21,
+        "objectName": "ItemCategory_MedFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 9,
+      "CatalogMesh": -59
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Seeds/ItemType_Seed_FractalRose",
+    "current": false,
+    "rootClass": "ItemType_Seed_FractalRose_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "Category": {
+        "raw": -10,
+        "objectName": "ItemCategory_Organics",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 10,
+      "CatalogMesh": -28
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Seeds/ItemType_Seed_SuperRose",
+    "current": false,
+    "rootClass": "ItemType_Seed_SuperRose_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 10,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "ItemType_Seed_FractalRose_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/Items/FaultFinder/FaultFinder_Eva_IT",
+    "current": false,
+    "rootClass": "FaultFinder_Eva_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/FaultFinder/FaultFinder_Gather_IT",
+    "current": false,
+    "rootClass": "FaultFinder_Gather_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/FaultFinder/FaultFinder_Unbury_IT",
+    "current": false,
+    "rootClass": "FaultFinder_Unbury_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/FaultFinder/FaultFinder_Align_IT",
+    "current": false,
+    "rootClass": "FaultFinder_Align_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/FaultFinder/FaultFinder_Crafted_IT",
+    "current": false,
+    "rootClass": "FaultFinder_Crafted_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bHiddenUntilUnlocked": true,
+      "UnlockCost": 0,
+      "Category": {
+        "raw": -14,
+        "objectName": "ItemCategory_SmFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 12,
+      "CatalogMesh": -37
+    }
+  },
+  {
+    "gamePath": "/Game/Items/Snails/TerrariumFox_EvaCM_IT",
+    "current": false,
+    "rootClass": "TerrariumFox_EvaCM_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 10,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "TerrariumSnail_Sylva_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 7,
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2024_LTE_Anniversary/Anniversary_Ingredient1_IT",
+    "current": false,
+    "rootClass": "Anniversary_Ingredient1_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2024_LTE_Anniversary/Anniversary_Ingredient2_IT",
+    "current": false,
+    "rootClass": "Anniversary_Ingredient2_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2024_LTE_Anniversary/Anniversary_Item1_IT",
+    "current": false,
+    "rootClass": "Anniversary_Item1_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2024_LTE_Anniversary/Anniversary_Item2_IT",
+    "current": false,
+    "rootClass": "Anniversary_Item2_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2024_LTE_Anniversary/Anniversary_Item3_IT",
+    "current": false,
+    "rootClass": "Anniversary_Item3_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2024_LTE_Anniversary/Anniversary_Item4_IT",
+    "current": false,
+    "rootClass": "Anniversary_Item4_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2024_LTE_Anniversary/Anniversary_Item5_IT",
+    "current": false,
+    "rootClass": "Anniversary_Item5_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2024_LTE_Anniversary/Anniversary_Item6_IT",
+    "current": false,
+    "rootClass": "Anniversary_Item6_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2024_LTE_Anniversary/Anniversary_Item7_IT",
+    "current": false,
+    "rootClass": "Anniversary_Item7_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2024_LTE_Anniversary/Anniversary_Item8_IT",
+    "current": false,
+    "rootClass": "Anniversary_Item8_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2024_LTE_Anniversary/Anniversary_Lore1_IT",
+    "current": false,
+    "rootClass": "Anniversary_Lore1_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2024_LTE_Anniversary/Anniversary_Lore2_IT",
+    "current": false,
+    "rootClass": "Anniversary_Lore2_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2024_LTE_Anniversary/Anniversary_Lore3_IT",
+    "current": false,
+    "rootClass": "Anniversary_Lore3_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2024_LTE_Anniversary/Anniversary_Lore4_IT",
+    "current": false,
+    "rootClass": "Anniversary_Lore4_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2024_LTE_Anniversary/Anniversary_Lore5_IT",
+    "current": false,
+    "rootClass": "Anniversary_Lore5_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/ResourceTapper",
+    "current": true,
+    "rootClass": "ResourceTapper_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "BreadboardPrinter_T1_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 4,
+      "CatalogMesh": -34
+    }
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2024_LTE_Spring/Spring_EventItem1_IT",
+    "current": false,
+    "rootClass": "Spring_EventItem1_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2024_LTE_Spring/Spring_Lore1_IT",
+    "current": false,
+    "rootClass": "Spring_Lore1_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2024_LTE_Spring/Spring_Lore2_IT",
+    "current": false,
+    "rootClass": "Spring_Lore2_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2024_LTE_Spring/Spring_Lore3_IT",
+    "current": false,
+    "rootClass": "Spring_Lore3_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2024_LTE_Spring/Spring_Lore4_IT",
+    "current": false,
+    "rootClass": "Spring_Lore4_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2024_LTE_Spring/Spring_Lore5_IT",
+    "current": false,
+    "rootClass": "Spring_Lore5_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Seeds/ItemType_Seed_Tappable_Arid_Cactus_a",
+    "current": false,
+    "rootClass": "ItemType_Seed_Tappable_Arid_Cactus_a_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "ItemType_Seed_Tappable_Terran_Tree_a_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Seeds/ItemType_Seed_Tappable_Exotic_Tree_a",
+    "current": false,
+    "rootClass": "ItemType_Seed_Tappable_Exotic_Tree_a_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "ItemType_Seed_Tappable_Terran_Tree_a_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Seeds/ItemType_Seed_Tappable_Radiated_Tree_a",
+    "current": false,
+    "rootClass": "ItemType_Seed_Tappable_Radiated_Tree_a_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "ItemType_Seed_Tappable_Terran_Tree_a_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Seeds/ItemType_Seed_Tappable_Terran_Tree_a",
+    "current": false,
+    "rootClass": "ItemType_Seed_Tappable_Terran_Tree_a_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "Category": {
+        "raw": -10,
+        "objectName": "ItemCategory_Organics",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 11,
+      "CatalogMesh": -28
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Seeds/ItemType_Seed_Tappable_Tundra_a",
+    "current": false,
+    "rootClass": "ItemType_Seed_Tappable_Tundra_a_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "ItemType_Seed_Tappable_Terran_Tree_a_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Seat_Large_B",
+    "current": true,
+    "rootClass": "Seat_Large_B_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bHiddenUntilUnlocked": true,
+      "UnlockCost": 2000,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 9,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "RoverT2_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 6,
+      "CatalogMesh": -49
+    }
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2024_LTE_Summer/Summer_Lore1_IT",
+    "current": false,
+    "rootClass": "Summer_Lore1_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2024_LTE_Summer/Summer_Lore2_IT",
+    "current": false,
+    "rootClass": "Summer_Lore2_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2024_LTE_Summer/Summer_Lore3_IT",
+    "current": false,
+    "rootClass": "Summer_Lore3_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2024_LTE_Summer/Summer_Lore4_IT",
+    "current": false,
+    "rootClass": "Summer_Lore4_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2024_LTE_Summer/Summer_Lore5_IT",
+    "current": false,
+    "rootClass": "Summer_Lore5_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2024_LTE_Fall/Fall_Lore1_IT",
+    "current": false,
+    "rootClass": "Fall_Lore1_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2024_LTE_Fall/Fall_Lore2_IT",
+    "current": false,
+    "rootClass": "Fall_Lore2_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2024_LTE_Fall/Fall_Lore3_IT",
+    "current": false,
+    "rootClass": "Fall_Lore3_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2024_LTE_Fall/Fall_Lore4_IT",
+    "current": false,
+    "rootClass": "Fall_Lore4_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2024_LTE_Fall/Fall_Lore5_IT",
+    "current": false,
+    "rootClass": "Fall_Lore5_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Intermediates/Fall_Biofuel2024_IT",
+    "current": false,
+    "rootClass": "Fall_Biofuel2024_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2024_LTE_Fall/Fall_2024_Seed_Leek_IT",
+    "current": false,
+    "rootClass": "Fall_2024_Seed_Leek_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Scenarios/Limited/2024_LTE_Fall/Fall_2024_Seed_Resipound_IT",
+    "current": false,
+    "rootClass": "Fall_2024_Seed_Resipound_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/ExtraLargeResourceCanister_IT",
+    "current": true,
+    "rootClass": "ExtraLargeResourceCanister_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bHiddenUntilUnlocked": true,
+      "UnlockCost": 1000000000,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 4,
+      "BaseItemType": {
+        "raw": -17,
+        "objectName": "Platform_Standard_T1x64_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -449
+    }
+  },
+  {
+    "gamePath": "/Game/U32_Expansion/Items/Ruby/Ruby_IT",
+    "current": false,
+    "rootClass": "Ruby_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bHiddenUntilUnlocked": true,
+      "UnlockCost": 1000000,
+      "Category": {
+        "raw": -15,
+        "objectName": "ItemCategory_SmFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 13,
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 4,
+      "CatalogMesh": -59
+    }
+  },
+  {
+    "gamePath": "/Game/U32_Expansion/Items/RootKit/GW_RootKit_Base_IT",
+    "current": false,
+    "rootClass": "GW_RootKit_Base_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/U32_Expansion/Puzzles/RootAccessVault01_IT",
+    "current": false,
+    "rootClass": "RootAccessVault01_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/U32_Expansion/Puzzles/RootAccessVault02_IT",
+    "current": false,
+    "rootClass": "RootAccessVault02_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/U32_Expansion/Puzzles/RootAccessVault03_IT",
+    "current": false,
+    "rootClass": "RootAccessVault03_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/ItemType_Scanner_Vault",
+    "current": false,
+    "rootClass": "ItemType_Scanner_Vault_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bHiddenUntilUnlocked": true,
+      "UnlockCost": 4000,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 10,
+      "BaseItemType": {
+        "raw": -6,
+        "objectName": "ItemType_Camera_T1_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 5,
+      "CatalogMesh": -40
+    }
+  },
+  {
+    "gamePath": "/Game/U32_Expansion/Items/GlitchShelter/DCipher/GW_DCipher_IT",
+    "current": false,
+    "rootClass": "GW_DCipher_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bHiddenUntilUnlocked": true,
+      "UnlockCost": 1000000,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "Ruby_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -42
+    }
+  },
+  {
+    "gamePath": "/Game/U32_Expansion/Items/LynLogs/LynLog1_IT",
+    "current": false,
+    "rootClass": "LynLog1_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/U32_Expansion/Items/LynLogs/LynLog2_IT",
+    "current": false,
+    "rootClass": "LynLog2_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/U32_Expansion/Items/LynLogs/LynLog3_IT",
+    "current": false,
+    "rootClass": "LynLog3_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/U32_Expansion/Items/LynLogs/LynLog4_IT",
+    "current": false,
+    "rootClass": "LynLog4_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/U32_Expansion/Items/BoneLog_IT",
+    "current": false,
+    "rootClass": "BoneLog_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/U32_Expansion/Items/GlitchShelter/GlitchShelter_T4_Starter_IT",
+    "current": false,
+    "rootClass": "GlitchShelter_T4_Starter_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bCreativeSpawnPackaged": true,
+      "UnlockCost": 4000,
+      "Category": {
+        "raw": -19,
+        "objectName": "ItemCategory_Exploration",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 10,
+      "CatalogMesh": -47
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Battery_RealLarge",
+    "current": true,
+    "rootClass": "Battery_RealLarge_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 16000,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 4,
+      "BaseItemType": {
+        "raw": -6,
+        "objectName": "Solar_Large_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 4,
+      "CatalogMesh": -42
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Platform_Standard_T3x1x2_IT",
+    "current": true,
+    "rootClass": "Platform_Standard_T3x1x2_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 500,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 3,
+      "BaseItemType": {
+        "raw": -2,
+        "objectName": "Platform_Standard_T3x1_P4_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 6,
+      "CatalogMesh": -38
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/PrinterCatagoryFilter_Plinth_T1_IT",
+    "current": true,
+    "rootClass": "PrinterCatagoryFilter_Plinth_T1_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 500,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 1,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "BreadboardPrinter_T1_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 5,
+      "CatalogMesh": -43
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/PrinterCatagoryFilter_Plinth_T2_IT",
+    "current": true,
+    "rootClass": "PrinterCatagoryFilter_Plinth_T2_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 500,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 1,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "BreadboardPrinter_T2_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 10,
+      "CatalogMesh": -48
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/PrinterCatagoryFilter_Plinth_T3_IT",
+    "current": true,
+    "rootClass": "PrinterCatagoryFilter_Plinth_T3_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 500,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 1,
+      "BaseItemType": {
+        "raw": -4,
+        "objectName": "BreadboardPrinter_T3_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 10,
+      "CatalogMesh": -42
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/Platform_Standard_T2x1x2_IT",
+    "current": true,
+    "rootClass": "Platform_Standard_T2x1x2_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 500,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 3,
+      "BaseItemType": {
+        "raw": -2,
+        "objectName": "Platform_Standard_T2x1_P4_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 5,
+      "CatalogMesh": -37
+    }
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/MegaStructures/Logistics_Complex/IT_LogisticsComplex",
+    "current": false,
+    "rootClass": "IT_LogisticsComplex_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/Items/TetherBooper/IT_TetherBooper",
+    "current": true,
+    "rootClass": "IT_TetherBooper_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 3750,
+      "Category": {
+        "raw": -15,
+        "objectName": "ItemCategory_SmFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 17,
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 5,
+      "CatalogMesh": -41
+    }
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/MegaStructures/Anchor/IT_MS_Anchor",
+    "current": false,
+    "rootClass": "IT_MS_Anchor_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "bCreativeSpawnPackaged": true,
+      "bHiddenUntilUnlocked": true,
+      "UnlockCost": 0,
+      "Category": {
+        "raw": -23,
+        "objectName": "ItemCategory_SmFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 16,
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -52
+    }
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/PROTO_ASSETS/Wreck/IT_MS_WreckAnchor",
+    "current": false,
+    "rootClass": "IT_MS_WreckAnchor_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/PROTO_ASSETS/Wreck/IT_MS_Wreck",
+    "current": false,
+    "rootClass": "IT_MS_Wreck_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/PROTO_ASSETS/Wreck/IT_MS_AnchorLandingPad",
+    "current": false,
+    "rootClass": "IT_MS_AnchorLandingPad_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/Items/TEMP/IT_OPSpawner",
+    "current": false,
+    "rootClass": "IT_OPSpawner_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/MegaStructures/Museum/IT_Museum",
+    "current": false,
+    "rootClass": "IT_Museum_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/PROTO_ASSETS/Biodome/IT_MS_Biodome",
+    "current": false,
+    "rootClass": "IT_MS_Biodome_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/Items/Splines/IT_SplinePost_ShortBundle",
+    "current": true,
+    "rootClass": "IT_SplinePost_ShortBundle_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 750,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 11,
+      "BaseItemType": {
+        "raw": -7,
+        "objectName": "RailPost_ShortBundle_ItemType_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -42
+    }
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/Items/Splines/IT_SplinePost_Short",
+    "current": false,
+    "rootClass": "IT_SplinePost_Short_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/Items/IconSignPost/IT_IconSignPost",
+    "current": true,
+    "rootClass": "IT_IconSignPost_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 1500,
+      "Category": {
+        "raw": -13,
+        "objectName": "ItemCategory_SmFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 14,
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 5,
+      "CatalogMesh": -38
+    }
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/PROTO_ASSETS/Biodome/IT_Biodome_Harvester",
+    "current": false,
+    "rootClass": "IT_Biodome_Harvester_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/PROTO_ASSETS/Biodome/IT_Biodome_SeedLauncher",
+    "current": false,
+    "rootClass": "IT_Biodome_SeedLauncher_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/PROTO_ASSETS/Biodome/IT_Biodome_Expansion",
+    "current": false,
+    "rootClass": "IT_Biodome_Expansion_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/PROTO_ASSETS/Biodome/IT_Biodome_ResourceStorage",
+    "current": false,
+    "rootClass": "IT_Biodome_ResourceStorage_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/PROTO_ASSETS/Biodome/IT_Biodome_OxygenExtractor",
+    "current": false,
+    "rootClass": "IT_Biodome_OxygenExtractor_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/PROTO_ASSETS/Biodome/IT_Biodome_Fertiliser",
+    "current": false,
+    "rootClass": "IT_Biodome_Fertiliser_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {}
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/MediumResourceCanisterPlinth_IT",
+    "current": false,
+    "rootClass": "MediumResourceCanisterPlinth_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "LodAnchorPost_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 7,
+      "CatalogMesh": -30
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/LargeResourceCanisterPlinth_IT",
+    "current": false,
+    "rootClass": "LargeResourceCanisterPlinth_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "LodAnchorPost_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 8,
+      "CatalogMesh": -29
+    }
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/Items/Decorations/FakeAquarium/IT_Deco_FakeAquarium",
+    "current": false,
+    "rootClass": "IT_Deco_FakeAquarium_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 1500,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 14,
+      "BaseItemType": {
+        "raw": -7,
+        "objectName": "IT_IconSignPost_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 8,
+      "CatalogMesh": -40
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/LargeGasCanister_IT",
+    "current": true,
+    "rootClass": "LargeGasCanister_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 10000,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 2,
+      "BaseItemType": {
+        "raw": -8,
+        "objectName": "LargeResourceCanister_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 7,
+      "CatalogMesh": -102
+    }
+  },
+  {
+    "gamePath": "/Game/Items/ItemTypes/Components/LiquidCanister_T3_IT",
+    "current": false,
+    "rootClass": "LiquidCanister_T3_IT_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "UnlockCost": 10000,
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 2,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "LargeResourceCanister_IT_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 8,
+      "CatalogMesh": -66
+    }
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/Items/Seeds/ItemType_Seed_Harvestable_Nubcap",
+    "current": false,
+    "rootClass": "ItemType_Seed_Harvestable_Nubcap_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -2,
+        "objectName": "ItemType_Seed_Harvestable_Artichoke_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 6,
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/Items/Seeds/ItemType_Seed_Harvestable_Artichoke",
+    "current": false,
+    "rootClass": "ItemType_Seed_Harvestable_Artichoke_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "Category": {
+        "raw": -10,
+        "objectName": "ItemCategory_Organics",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 12,
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 9,
+      "CatalogMesh": -28
+    }
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/Items/Seeds/ItemType_Seed_Harvestable_Bubbulb",
+    "current": false,
+    "rootClass": "ItemType_Seed_Harvestable_Bubbulb_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -2,
+        "objectName": "ItemType_Seed_Harvestable_Artichoke_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/Items/Seeds/ItemType_Seed_Harvestable_Conepod",
+    "current": false,
+    "rootClass": "ItemType_Seed_Harvestable_Conepod_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -2,
+        "objectName": "ItemType_Seed_Harvestable_Artichoke_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/Items/Seeds/ItemType_Seed_Harvestable_Dewtrunk",
+    "current": false,
+    "rootClass": "ItemType_Seed_Harvestable_Dewtrunk_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -2,
+        "objectName": "ItemType_Seed_Harvestable_Artichoke_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/Items/Seeds/ItemType_Seed_Harvestable_FinWheel",
+    "current": false,
+    "rootClass": "ItemType_Seed_Harvestable_FinWheel_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -2,
+        "objectName": "ItemType_Seed_Harvestable_Artichoke_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 4,
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/Items/Seeds/ItemType_Seed_Harvestable_HornStalk",
+    "current": false,
+    "rootClass": "ItemType_Seed_Harvestable_HornStalk_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -2,
+        "objectName": "ItemType_Seed_Harvestable_Artichoke_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 5,
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/Items/Decorations/RoboBonsai/IT_Deco_Bonsai",
+    "current": false,
+    "rootClass": "IT_Deco_Bonsai_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 14,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "IT_IconSignPost_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 1,
+      "CatalogMesh": -38
+    }
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/Items/Decorations/globes/IT_Deco_ModelPlanet",
+    "current": false,
+    "rootClass": "IT_Deco_ModelPlanet_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 5,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "IT_IconSignPost_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 4,
+      "CatalogMesh": -39
+    }
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/Items/Decorations/BottledItems/IT_Deco_BottleShip",
+    "current": false,
+    "rootClass": "IT_Deco_BottleShip_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 5,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "IT_IconSignPost_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 3,
+      "CatalogMesh": -38
+    }
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/Items/Decorations/BottledItems/IT_Deco_BottleOP",
+    "current": false,
+    "rootClass": "IT_Deco_BottleOP_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 5,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "IT_IconSignPost_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 2,
+      "CatalogMesh": -38
+    }
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/Items/Seeds/MegaSeeds/ItemType_Seed_Harvestable_Artichoke_Mega",
+    "current": false,
+    "rootClass": "ItemType_Seed_Harvestable_Artichoke_Mega_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -2,
+        "objectName": "ItemType_Seed_Harvestable_Artichoke_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 7,
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/Items/Seeds/MegaSeeds/ItemType_Seed_Harvestable_Bubbulb_Mega",
+    "current": false,
+    "rootClass": "ItemType_Seed_Harvestable_Bubbulb_Mega_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -2,
+        "objectName": "ItemType_Seed_Harvestable_Artichoke_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 8,
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/Items/Seeds/MegaSeeds/ItemType_Seed_Harvestable_Conepod_Mega",
+    "current": false,
+    "rootClass": "ItemType_Seed_Harvestable_Conepod_Mega_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -2,
+        "objectName": "ItemType_Seed_Harvestable_Artichoke_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 9,
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/Items/Seeds/MegaSeeds/ItemType_Seed_Harvestable_Dewtrunk_Mega",
+    "current": false,
+    "rootClass": "ItemType_Seed_Harvestable_Dewtrunk_Mega_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -2,
+        "objectName": "ItemType_Seed_Harvestable_Artichoke_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 10,
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/Items/Seeds/MegaSeeds/ItemType_Seed_Harvestable_FinWheel_Mega",
+    "current": false,
+    "rootClass": "ItemType_Seed_Harvestable_FinWheel_Mega_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -2,
+        "objectName": "ItemType_Seed_Harvestable_Artichoke_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 11,
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/Items/Seeds/MegaSeeds/ItemType_Seed_Harvestable_HornStalk_Mega",
+    "current": false,
+    "rootClass": "ItemType_Seed_Harvestable_HornStalk_Mega_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -2,
+        "objectName": "ItemType_Seed_Harvestable_Artichoke_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 12,
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/Items/Seeds/MegaSeeds/ItemType_Seed_Harvestable_Nubcap_Mega",
+    "current": false,
+    "rootClass": "ItemType_Seed_Harvestable_Nubcap_Mega_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsCreativeModeOnly": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -2,
+        "objectName": "ItemType_Seed_Harvestable_Artichoke_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 13,
+      "CatalogMesh": -31
+    }
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/Items/Decorations/LavaLamp/IT_Deco_LavaLamp",
+    "current": false,
+    "rootClass": "IT_Deco_LavaLamp_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 5,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "IT_IconSignPost_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 6,
+      "CatalogMesh": -39
+    }
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/Items/Decorations/LavaLamp/IT_Deco_LavaLamp_Helmet",
+    "current": false,
+    "rootClass": "IT_Deco_LavaLamp_Helmet_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bIsBaseItem": false,
+      "CategorySequenceNumber": 5,
+      "BaseItemType": {
+        "raw": -5,
+        "objectName": "IT_IconSignPost_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 7,
+      "CatalogMesh": -39
+    }
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/Items/Megadeconstructor/IT_MegastructureDeconstructor",
+    "current": false,
+    "rootClass": "IT_MegastructureDeconstructor_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bHiddenUntilUnlocked": true,
+      "UnlockCost": 1500,
+      "Category": {
+        "raw": -14,
+        "objectName": "ItemCategory_SmFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 15,
+      "CatalogMesh": -39
+    }
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/Items/MusicalMushroom/IT_MusicalMushroom",
+    "current": false,
+    "rootClass": "IT_MusicalMushroom_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bHiddenUntilUnlocked": true,
+      "UnlockCost": 1500,
+      "Category": {
+        "raw": -16,
+        "objectName": "ItemCategory_SmFab",
+        "className": "ItemCatalogCategoryDefinition"
+      },
+      "CategorySequenceNumber": 20,
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 5,
+      "CatalogMesh": -41
+    }
+  },
+  {
+    "gamePath": "/Game/U36_Expansion/Items/Shuttle/IT_PersonalBeepyShuttle",
+    "current": true,
+    "rootClass": "IT_PersonalBeepyShuttle_C",
+    "nameKey": null,
+    "en": "",
+    "zh": "",
+    "catalog": {
+      "bHiddenUntilUnlocked": true,
+      "UnlockCost": 0,
+      "bIsBaseItem": false,
+      "BaseItemType": {
+        "raw": -3,
+        "objectName": "Rover_XL_C",
+        "className": "BlueprintGeneratedClass"
+      },
+      "VariantType": "EItemVariantType::Engineer",
+      "VariationSequenceNumber": 5,
+      "CatalogMesh": -55
+    }
+  }
+]

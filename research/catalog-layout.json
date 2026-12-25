@@ -1,0 +1,1918 @@
+{
+  "generatedAt": "2026-12-16",
+  "source": "Astroneer 1.45.1 item assets (MasterItemList + ItemCatalogData)",
+  "pageDefs": [
+    {
+      "page": 1,
+      "key": "ItemCategory_Backpack",
+      "label": "背包",
+      "en": "Backpack",
+      "printer": "背包打印机"
+    },
+    {
+      "page": 2,
+      "key": "ItemCategory_SmFab",
+      "label": "小型打印机",
+      "en": "Small Printer",
+      "printer": "小型打印机"
+    },
+    {
+      "page": 3,
+      "key": "ItemCategory_MedFab",
+      "label": "中型打印机",
+      "en": "Medium Printer",
+      "printer": "中型打印机"
+    },
+    {
+      "page": 4,
+      "key": "ItemCategory_LgFab",
+      "label": "大型打印机",
+      "en": "Large Printer",
+      "printer": "大型打印机"
+    }
+  ],
+  "rows": {
+    "1": [
+      {
+        "row": 1,
+        "baseClass": "BreadboardPrinter_T1_C",
+        "basePath": "/Game/Items/ItemTypes/Components/BreadboardPrinter_T1"
+      },
+      {
+        "row": 2,
+        "baseClass": "TetherBundle_C",
+        "basePath": "/Game/Items/ItemTypes/Components/TetherBundle"
+      },
+      {
+        "row": 3,
+        "baseClass": "LiquidCanister_C",
+        "basePath": "/Game/Items/ItemTypes/Minables/LiquidCanister"
+      },
+      {
+        "row": 4,
+        "baseClass": "Generator_Small_C",
+        "basePath": "/Game/Items/ItemTypes/Components/Generator_Small"
+      },
+      {
+        "row": 5,
+        "baseClass": "Augment_PerformanceBoost_C",
+        "basePath": "/Game/Items/ItemTypes/Components/Augment_PerformanceBoost"
+      },
+      {
+        "row": 6,
+        "baseClass": "Augment_HardTerrain_1_C",
+        "basePath": "/Game/Items/ItemTypes/Components/Augment_HardTerrain_1"
+      },
+      {
+        "row": 7,
+        "baseClass": "Dynamite_C",
+        "basePath": "/Game/Items/ItemTypes/Components/Dynamite"
+      },
+      {
+        "row": 8,
+        "baseClass": "ItemType_Camera_T1_C",
+        "basePath": "/Game/Items/ItemTypes/Components/ItemType_Camera_T1"
+      },
+      {
+        "row": 9,
+        "baseClass": "ConsumableJumpjet_IT_C",
+        "basePath": "/Game/Items/ItemTypes/Components/ConsumableJumpjet_IT"
+      },
+      {
+        "row": 10,
+        "baseClass": "Repackager_T1_C",
+        "basePath": "/Game/Items/ItemTypes/Components/Repackager_T1"
+      }
+    ],
+    "2": [
+      {
+        "row": 1,
+        "baseClass": "BreadboardPrinter_T2_C",
+        "basePath": "/Game/Items/ItemTypes/Components/BreadboardPrinter_T2"
+      },
+      {
+        "row": 2,
+        "baseClass": "AutoCraneMedium_IT_C",
+        "basePath": "/Game/Items/ItemTypes/Components/AutoCraneMedium_IT"
+      },
+      {
+        "row": 3,
+        "baseClass": "Actuator_Power_IT_C",
+        "basePath": "/Game/Items/ItemTypes/Actuators/Actuator_Power_IT"
+      },
+      {
+        "row": 4,
+        "baseClass": "Actuator_Button_IT_C",
+        "basePath": "/Game/Items/ItemTypes/Actuators/Actuator_Button_IT"
+      },
+      {
+        "row": 5,
+        "baseClass": "ExtenderBundle_C",
+        "basePath": "/Game/Items/ItemTypes/Components/ExtenderBundle"
+      },
+      {
+        "row": 6,
+        "baseClass": "Generator_C",
+        "basePath": "/Game/Items/ItemTypes/Components/Generator"
+      },
+      {
+        "row": 7,
+        "baseClass": "Platform_Standard_T2x1_P4_C",
+        "basePath": "/Game/Items/ItemTypes/Components/Platform_Standard_T2x1_P4"
+      },
+      {
+        "row": 8,
+        "baseClass": "StorageRack_Medium_C",
+        "basePath": "/Game/Items/ItemTypes/Components/StorageRack_Medium"
+      },
+      {
+        "row": 9,
+        "baseClass": "Seat_Medium_C",
+        "basePath": "/Game/Items/ItemTypes/Components/Seat_Medium"
+      },
+      {
+        "row": 10,
+        "baseClass": "Paver_T2_IT_C",
+        "basePath": "/Game/Items/ItemTypes/Components/Paver_T2_IT"
+      },
+      {
+        "row": 11,
+        "baseClass": "Thruster_Consumable_C",
+        "basePath": "/Game/Items/ItemTypes/Components/Thruster_Consumable"
+      },
+      {
+        "row": 12,
+        "baseClass": "RailPost_ShortBundle_ItemType_C",
+        "basePath": "/Game/Vehicles/Rails/RailPost_ShortBundle_ItemType"
+      },
+      {
+        "row": 13,
+        "baseClass": "IT_IconSignPost_C",
+        "basePath": "/Game/U36_Expansion/Items/IconSignPost/IT_IconSignPost"
+      },
+      {
+        "row": 14,
+        "baseClass": "IT_TetherBooper_C",
+        "basePath": "/Game/U36_Expansion/Items/TetherBooper/IT_TetherBooper"
+      }
+    ],
+    "3": [
+      {
+        "row": 1,
+        "baseClass": "BreadboardPrinter_T3_C",
+        "basePath": "/Game/Items/ItemTypes/Components/BreadboardPrinter_T3"
+      },
+      {
+        "row": 2,
+        "baseClass": "ResearchModule_Tier2_C",
+        "basePath": "/Game/Items/ItemTypes/Components/ResearchModule_Tier2"
+      },
+      {
+        "row": 3,
+        "baseClass": "Solar_Large_IT_C",
+        "basePath": "/Game/Items/ItemTypes/Solar_Large_IT"
+      },
+      {
+        "row": 4,
+        "baseClass": "Platform_Standard_T3x1_P4_C",
+        "basePath": "/Game/Items/ItemTypes/Components/Platform_Standard_T3x1_P4"
+      },
+      {
+        "row": 5,
+        "baseClass": "LargeResourceCanister_IT_C",
+        "basePath": "/Game/Items/ItemTypes/Components/LargeResourceCanister_IT"
+      },
+      {
+        "row": 6,
+        "baseClass": "RoverT2_C",
+        "basePath": "/Game/Items/ItemTypes/Components/RoverT2"
+      },
+      {
+        "row": 7,
+        "baseClass": "RailCar_Engine_ItemType_C",
+        "basePath": "/Game/Vehicles/Rails/RailCar_Engine_ItemType"
+      },
+      {
+        "row": 8,
+        "baseClass": "Object_Ball_Beach_LargeA_IT_C",
+        "basePath": "/Game/Items/ItemTypes/Components/Object_Ball_Beach_LargeA_IT"
+      }
+    ],
+    "4": [
+      {
+        "row": 1,
+        "baseClass": "Shelter_T4_C",
+        "basePath": "/Game/Items/ItemTypes/Components/Shelter_T4"
+      },
+      {
+        "row": 2,
+        "baseClass": "Solar_Array_T4_C",
+        "basePath": "/Game/Items/ItemTypes/Components/Solar_Array_T4"
+      },
+      {
+        "row": 3,
+        "baseClass": "Platform_Arch_t1x6_IT_C",
+        "basePath": "/Game/Items/ItemTypes/Components/Platform_Arch_t1x6_IT"
+      },
+      {
+        "row": 4,
+        "baseClass": "Storage_Ring_T2_T1x6_C",
+        "basePath": "/Game/Items/ItemTypes/Components/Storage_Ring_T2_T1x6"
+      },
+      {
+        "row": 5,
+        "baseClass": "Platform_Standard_T4x1_P8_C",
+        "basePath": "/Game/Items/ItemTypes/Components/Platform_Standard_T4x1_P8"
+      },
+      {
+        "row": 6,
+        "baseClass": "Platform_Standard_T1x64_C",
+        "basePath": "/Game/Items/ItemTypes/Components/Platform_Standard_T1x64"
+      },
+      {
+        "row": 7,
+        "baseClass": "Rover_XL_C",
+        "basePath": "/Game/Items/ItemTypes/Components/Rover_XL"
+      },
+      {
+        "row": 8,
+        "baseClass": "RailPost_Station_ItemType_C",
+        "basePath": "/Game/Vehicles/Rails/RailPost_Station_ItemType"
+      }
+    ]
+  },
+  "items": {
+    "hoverboard": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 9,
+      "col": 3,
+      "baseItemId": "solid-fuel-jump-jet",
+      "baseClass": "ConsumableJumpjet_IT_C",
+      "isBase": false
+    },
+    "beacon": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 3,
+      "col": 2,
+      "baseItemId": "small-canister",
+      "baseClass": "LiquidCanister_C",
+      "isBase": false
+    },
+    "small-canister": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 3,
+      "col": 1,
+      "baseItemId": "small-canister",
+      "baseClass": "LiquidCanister_C",
+      "isBase": true
+    },
+    "extra-large-platform-c": {
+      "page": 4,
+      "pageKey": "ItemCategory_LgFab",
+      "pageLabel": "大型打印机",
+      "pageEn": "Large Printer",
+      "row": 5,
+      "col": 3,
+      "baseItemId": "extra-large-platform-a",
+      "baseClass": "Platform_Standard_T4x1_P8_C",
+      "isBase": false
+    },
+    "large-shuttle": {
+      "page": 4,
+      "pageKey": "ItemCategory_LgFab",
+      "pageLabel": "大型打印机",
+      "pageEn": "Large Printer",
+      "row": 7,
+      "col": 5,
+      "baseItemId": "large-rover",
+      "baseClass": "Rover_XL_C",
+      "isBase": false
+    },
+    "power-cells": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 4,
+      "col": 2,
+      "baseItemId": "small-generator",
+      "baseClass": "Generator_Small_C",
+      "isBase": false
+    },
+    "figurine-platform": {
+      "page": 4,
+      "pageKey": "ItemCategory_LgFab",
+      "pageLabel": "大型打印机",
+      "pageEn": "Large Printer",
+      "row": 6,
+      "col": 1,
+      "baseItemId": "figurine-platform",
+      "baseClass": "Platform_Standard_T1x64_C",
+      "isBase": true
+    },
+    "drill-strength-3": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 10,
+      "col": 4,
+      "baseItemId": "paver",
+      "baseClass": "Paver_T2_IT_C",
+      "isBase": false
+    },
+    "trade-platform": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 2,
+      "col": 3,
+      "baseItemId": "research-chamber",
+      "baseClass": "ResearchModule_Tier2_C",
+      "isBase": false
+    },
+    "boost-mod": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 5,
+      "col": 1,
+      "baseItemId": "boost-mod",
+      "baseClass": "Augment_PerformanceBoost_C",
+      "isBase": true
+    },
+    "medium-shredder": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 1,
+      "col": 3,
+      "baseItemId": "medium-printer",
+      "baseClass": "BreadboardPrinter_T2_C",
+      "isBase": false
+    },
+    "fireworks": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 7,
+      "col": 2,
+      "baseItemId": "dynamite",
+      "baseClass": "Dynamite_C",
+      "isBase": false
+    },
+    "large-printer": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 1,
+      "col": 1,
+      "baseItemId": "large-printer",
+      "baseClass": "BreadboardPrinter_T3_C",
+      "isBase": true
+    },
+    "large-platform-b": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 4,
+      "col": 2,
+      "baseItemId": "large-platform-a",
+      "baseClass": "Platform_Standard_T3x1_P4_C",
+      "isBase": false
+    },
+    "alignment-mod": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 5,
+      "col": 5,
+      "baseItemId": "boost-mod",
+      "baseClass": "Augment_PerformanceBoost_C",
+      "isBase": false
+    },
+    "dynamite": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 7,
+      "col": 1,
+      "baseItemId": "dynamite",
+      "baseClass": "Dynamite_C",
+      "isBase": true
+    },
+    "small-solar": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 4,
+      "col": 3,
+      "baseItemId": "small-generator",
+      "baseClass": "Generator_Small_C",
+      "isBase": false
+    },
+    "drill-mod-2": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 6,
+      "col": 2,
+      "baseItemId": "drill-mod-1",
+      "baseClass": "Augment_HardTerrain_1_C",
+      "isBase": false
+    },
+    "drill-mod-3": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 6,
+      "col": 3,
+      "baseItemId": "drill-mod-1",
+      "baseClass": "Augment_HardTerrain_1_C",
+      "isBase": false
+    },
+    "medium-wind-turbine": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 6,
+      "col": 3,
+      "baseItemId": "medium-generator",
+      "baseClass": "Generator_C",
+      "isBase": false
+    },
+    "small-wind-turbine": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 4,
+      "col": 4,
+      "baseItemId": "small-generator",
+      "baseClass": "Generator_Small_C",
+      "isBase": false
+    },
+    "small-shuttle": {
+      "page": 4,
+      "pageKey": "ItemCategory_LgFab",
+      "pageLabel": "大型打印机",
+      "pageEn": "Large Printer",
+      "row": 7,
+      "col": 3,
+      "baseItemId": "large-rover",
+      "baseClass": "Rover_XL_C",
+      "isBase": false
+    },
+    "auto-arm": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 2,
+      "col": 1,
+      "baseItemId": "auto-arm",
+      "baseClass": "AutoCraneMedium_IT_C",
+      "isBase": true
+    },
+    "rail-engine": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 7,
+      "col": 1,
+      "baseItemId": "rail-engine",
+      "baseClass": "RailCar_Engine_ItemType_C",
+      "isBase": true
+    },
+    "xl-extended-platform": {
+      "page": 4,
+      "pageKey": "ItemCategory_LgFab",
+      "pageLabel": "大型打印机",
+      "pageEn": "Large Printer",
+      "row": 5,
+      "col": 5,
+      "baseItemId": "extra-large-platform-a",
+      "baseClass": "Platform_Standard_T4x1_P8_C",
+      "isBase": false
+    },
+    "medium-platform-b": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 7,
+      "col": 2,
+      "baseItemId": "medium-platform-a",
+      "baseClass": "Platform_Standard_T2x1_P4_C",
+      "isBase": false
+    },
+    "large-solar-panel": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 3,
+      "col": 1,
+      "baseItemId": "large-solar-panel",
+      "baseClass": "Solar_Large_IT_C",
+      "isBase": true
+    },
+    "inhibitor-mod": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 5,
+      "col": 4,
+      "baseItemId": "boost-mod",
+      "baseClass": "Augment_PerformanceBoost_C",
+      "isBase": false
+    },
+    "field-shelter": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 1,
+      "col": 4,
+      "baseItemId": "medium-printer",
+      "baseClass": "BreadboardPrinter_T2_C",
+      "isBase": false
+    },
+    "medium-storage": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 8,
+      "col": 1,
+      "baseItemId": "medium-storage",
+      "baseClass": "StorageRack_Medium_C",
+      "isBase": true
+    },
+    "medium-resource-canister": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 2,
+      "col": 2,
+      "baseItemId": "auto-arm",
+      "baseClass": "AutoCraneMedium_IT_C",
+      "isBase": false
+    },
+    "drill-strength-2": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 10,
+      "col": 3,
+      "baseItemId": "paver",
+      "baseClass": "Paver_T2_IT_C",
+      "isBase": false
+    },
+    "large-shredder": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 2,
+      "col": 4,
+      "baseItemId": "research-chamber",
+      "baseClass": "ResearchModule_Tier2_C",
+      "isBase": false
+    },
+    "rover-seat": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 9,
+      "col": 1,
+      "baseItemId": "rover-seat",
+      "baseClass": "Seat_Medium_C",
+      "isBase": true
+    },
+    "medium-storage-silo": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 8,
+      "col": 2,
+      "baseItemId": "medium-storage",
+      "baseClass": "StorageRack_Medium_C",
+      "isBase": false
+    },
+    "extra-large-curved-platform": {
+      "page": 4,
+      "pageKey": "ItemCategory_LgFab",
+      "pageLabel": "大型打印机",
+      "pageEn": "Large Printer",
+      "row": 5,
+      "col": 4,
+      "baseItemId": "extra-large-platform-a",
+      "baseClass": "Platform_Standard_T4x1_P8_C",
+      "isBase": false
+    },
+    "xl-sensor-arch": {
+      "page": 4,
+      "pageKey": "ItemCategory_LgFab",
+      "pageLabel": "大型打印机",
+      "pageEn": "Large Printer",
+      "row": 3,
+      "col": 2,
+      "baseItemId": "medium-sensor-arch",
+      "baseClass": "Platform_Arch_t1x6_IT_C",
+      "isBase": false
+    },
+    "glowsticks": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 3,
+      "col": 4,
+      "baseItemId": "small-canister",
+      "baseClass": "LiquidCanister_C",
+      "isBase": false
+    },
+    "large-storage-silo-a": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 5,
+      "col": 3,
+      "baseItemId": "large-resource-canister",
+      "baseClass": "LargeResourceCanister_IT_C",
+      "isBase": false
+    },
+    "oxygen-filters": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 2,
+      "col": 2,
+      "baseItemId": "tethers",
+      "baseClass": "TetherBundle_C",
+      "isBase": false
+    },
+    "medium-generator": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 6,
+      "col": 1,
+      "baseItemId": "medium-generator",
+      "baseClass": "Generator_C",
+      "isBase": true
+    },
+    "xl-sensor-hoop-b": {
+      "page": 4,
+      "pageKey": "ItemCategory_LgFab",
+      "pageLabel": "大型打印机",
+      "pageEn": "Large Printer",
+      "row": 4,
+      "col": 5,
+      "baseItemId": "large-sensor-ring",
+      "baseClass": "Storage_Ring_T2_T1x6_C",
+      "isBase": false
+    },
+    "delay-repeater": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 4,
+      "col": 3,
+      "baseItemId": "button-repeater",
+      "baseClass": "Actuator_Button_IT_C",
+      "isBase": false
+    },
+    "trailer": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 9,
+      "col": 3,
+      "baseItemId": "rover-seat",
+      "baseClass": "Seat_Medium_C",
+      "isBase": false
+    },
+    "medium-printer": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 1,
+      "col": 1,
+      "baseItemId": "medium-printer",
+      "baseClass": "BreadboardPrinter_T2_C",
+      "isBase": true
+    },
+    "vtol": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 6,
+      "col": 4,
+      "baseItemId": "buggy",
+      "baseClass": "RoverT2_C",
+      "isBase": false
+    },
+    "large-rover-seat": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 6,
+      "col": 2,
+      "baseItemId": "buggy",
+      "baseClass": "RoverT2_C",
+      "isBase": false
+    },
+    "medium-battery": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 6,
+      "col": 4,
+      "baseItemId": "medium-generator",
+      "baseClass": "Generator_C",
+      "isBase": false
+    },
+    "medium-fluid-and-soil-canister": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 2,
+      "col": 3,
+      "baseItemId": "auto-arm",
+      "baseClass": "AutoCraneMedium_IT_C",
+      "isBase": false
+    },
+    "large-extended-platform": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 4,
+      "col": 6,
+      "baseItemId": "large-platform-a",
+      "baseClass": "Platform_Standard_T3x1_P4_C",
+      "isBase": false
+    },
+    "battery-sensor": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 3,
+      "col": 3,
+      "baseItemId": "power-sensor",
+      "baseClass": "Actuator_Power_IT_C",
+      "isBase": false
+    },
+    "large-active-storage": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 5,
+      "col": 5,
+      "baseItemId": "large-resource-canister",
+      "baseClass": "LargeResourceCanister_IT_C",
+      "isBase": false
+    },
+    "tractor": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 9,
+      "col": 2,
+      "baseItemId": "rover-seat",
+      "baseClass": "Seat_Medium_C",
+      "isBase": false
+    },
+    "worklight": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 3,
+      "col": 3,
+      "baseItemId": "small-canister",
+      "baseClass": "LiquidCanister_C",
+      "isBase": false
+    },
+    "storage-sensor": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 3,
+      "col": 2,
+      "baseItemId": "power-sensor",
+      "baseClass": "Actuator_Power_IT_C",
+      "isBase": false
+    },
+    "xl-sensor-canopy": {
+      "page": 4,
+      "pageKey": "ItemCategory_LgFab",
+      "pageLabel": "大型打印机",
+      "pageEn": "Large Printer",
+      "row": 3,
+      "col": 3,
+      "baseItemId": "medium-sensor-arch",
+      "baseClass": "Platform_Arch_t1x6_IT_C",
+      "isBase": false
+    },
+    "soil-centrifuge": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 1,
+      "col": 3,
+      "baseItemId": "large-printer",
+      "baseClass": "BreadboardPrinter_T3_C",
+      "isBase": false
+    },
+    "medium-t-platform": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 7,
+      "col": 5,
+      "baseItemId": "medium-platform-a",
+      "baseClass": "Platform_Standard_T2x1_P4_C",
+      "isBase": false
+    },
+    "power-sensor": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 3,
+      "col": 1,
+      "baseItemId": "power-sensor",
+      "baseClass": "Actuator_Power_IT_C",
+      "isBase": true
+    },
+    "extra-large-shredder": {
+      "page": 4,
+      "pageKey": "ItemCategory_LgFab",
+      "pageLabel": "大型打印机",
+      "pageEn": "Large Printer",
+      "row": 1,
+      "col": 3,
+      "baseItemId": "shelter",
+      "baseClass": "Shelter_T4_C",
+      "isBase": false
+    },
+    "large-platform-c": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 4,
+      "col": 3,
+      "baseItemId": "large-platform-a",
+      "baseClass": "Platform_Standard_T3x1_P4_C",
+      "isBase": false
+    },
+    "small-printer": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 1,
+      "col": 1,
+      "baseItemId": "small-printer",
+      "baseClass": "BreadboardPrinter_T1_C",
+      "isBase": true
+    },
+    "tall-storage": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 8,
+      "col": 3,
+      "baseItemId": "medium-storage",
+      "baseClass": "StorageRack_Medium_C",
+      "isBase": false
+    },
+    "large-rover": {
+      "page": 4,
+      "pageKey": "ItemCategory_LgFab",
+      "pageLabel": "大型打印机",
+      "pageEn": "Large Printer",
+      "row": 7,
+      "col": 1,
+      "baseItemId": "large-rover",
+      "baseClass": "Rover_XL_C",
+      "isBase": true
+    },
+    "oxygen-tank": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 2,
+      "col": 3,
+      "baseItemId": "tethers",
+      "baseClass": "TetherBundle_C",
+      "isBase": false
+    },
+    "small-generator": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 4,
+      "col": 1,
+      "baseItemId": "small-generator",
+      "baseClass": "Generator_Small_C",
+      "isBase": true
+    },
+    "recreational-sphere": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 8,
+      "col": 1,
+      "baseItemId": "recreational-sphere",
+      "baseClass": "Object_Ball_Beach_LargeA_IT_C",
+      "isBase": true
+    },
+    "winch": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 9,
+      "col": 5,
+      "baseItemId": "rover-seat",
+      "baseClass": "Seat_Medium_C",
+      "isBase": false
+    },
+    "packager": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 10,
+      "col": 1,
+      "baseItemId": "packager",
+      "baseClass": "Repackager_T1_C",
+      "isBase": true
+    },
+    "small-battery": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 4,
+      "col": 5,
+      "baseItemId": "small-generator",
+      "baseClass": "Generator_Small_C",
+      "isBase": false
+    },
+    "splitter": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 5,
+      "col": 3,
+      "baseItemId": "power-extenders",
+      "baseClass": "ExtenderBundle_C",
+      "isBase": false
+    },
+    "large-sensor-hoop-a": {
+      "page": 4,
+      "pageKey": "ItemCategory_LgFab",
+      "pageLabel": "大型打印机",
+      "pageEn": "Large Printer",
+      "row": 4,
+      "col": 2,
+      "baseItemId": "large-sensor-ring",
+      "baseClass": "Storage_Ring_T2_T1x6_C",
+      "isBase": false
+    },
+    "medium-shuttle": {
+      "page": 4,
+      "pageKey": "ItemCategory_LgFab",
+      "pageLabel": "大型打印机",
+      "pageEn": "Large Printer",
+      "row": 7,
+      "col": 4,
+      "baseItemId": "large-rover",
+      "baseClass": "Rover_XL_C",
+      "isBase": false
+    },
+    "terrain-analyzer": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 8,
+      "col": 4,
+      "baseItemId": "small-camera",
+      "baseClass": "ItemType_Camera_T1_C",
+      "isBase": false
+    },
+    "power-switch": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 5,
+      "col": 2,
+      "baseItemId": "power-extenders",
+      "baseClass": "ExtenderBundle_C",
+      "isBase": false
+    },
+    "solid-fuel-thruster": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 11,
+      "col": 1,
+      "baseItemId": "solid-fuel-thruster",
+      "baseClass": "Thruster_Consumable_C",
+      "isBase": true
+    },
+    "large-platform-a": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 4,
+      "col": 1,
+      "baseItemId": "large-platform-a",
+      "baseClass": "Platform_Standard_T3x1_P4_C",
+      "isBase": true
+    },
+    "medium-solar-panel": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 6,
+      "col": 2,
+      "baseItemId": "medium-generator",
+      "baseClass": "Generator_C",
+      "isBase": false
+    },
+    "shelter": {
+      "page": 4,
+      "pageKey": "ItemCategory_LgFab",
+      "pageLabel": "大型打印机",
+      "pageEn": "Large Printer",
+      "row": 1,
+      "col": 1,
+      "baseItemId": "shelter",
+      "baseClass": "Shelter_T4_C",
+      "isBase": true
+    },
+    "medium-buggy-horn": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 9,
+      "col": 4,
+      "baseItemId": "rover-seat",
+      "baseClass": "Seat_Medium_C",
+      "isBase": false
+    },
+    "hydrazine-thruster": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 11,
+      "col": 2,
+      "baseItemId": "solid-fuel-thruster",
+      "baseClass": "Thruster_Consumable_C",
+      "isBase": false
+    },
+    "chemistry-lab": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 1,
+      "col": 4,
+      "baseItemId": "large-printer",
+      "baseClass": "BreadboardPrinter_T3_C",
+      "isBase": false
+    },
+    "extra-large-platform-a": {
+      "page": 4,
+      "pageKey": "ItemCategory_LgFab",
+      "pageLabel": "大型打印机",
+      "pageEn": "Large Printer",
+      "row": 5,
+      "col": 1,
+      "baseItemId": "extra-large-platform-a",
+      "baseClass": "Platform_Standard_T4x1_P8_C",
+      "isBase": true
+    },
+    "large-wind-turbine": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 3,
+      "col": 2,
+      "baseItemId": "large-solar-panel",
+      "baseClass": "Solar_Large_IT_C",
+      "isBase": false
+    },
+    "auto-extractor": {
+      "page": 4,
+      "pageKey": "ItemCategory_LgFab",
+      "pageLabel": "大型打印机",
+      "pageEn": "Large Printer",
+      "row": 1,
+      "col": 2,
+      "baseItemId": "shelter",
+      "baseClass": "Shelter_T4_C",
+      "isBase": false
+    },
+    "portable-oxygenator": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 2,
+      "col": 4,
+      "baseItemId": "tethers",
+      "baseClass": "TetherBundle_C",
+      "isBase": false
+    },
+    "power-extenders": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 5,
+      "col": 1,
+      "baseItemId": "power-extenders",
+      "baseClass": "ExtenderBundle_C",
+      "isBase": true
+    },
+    "tall-rail-post-bundle": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 12,
+      "col": 2,
+      "baseItemId": "rail-post-bundle",
+      "baseClass": "RailPost_ShortBundle_ItemType_C",
+      "isBase": false
+    },
+    "atmospheric-condenser": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 1,
+      "col": 5,
+      "baseItemId": "large-printer",
+      "baseClass": "BreadboardPrinter_T3_C",
+      "isBase": false
+    },
+    "crane": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 6,
+      "col": 5,
+      "baseItemId": "buggy",
+      "baseClass": "RoverT2_C",
+      "isBase": false
+    },
+    "tethers": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 2,
+      "col": 1,
+      "baseItemId": "tethers",
+      "baseClass": "TetherBundle_C",
+      "isBase": true
+    },
+    "medium-platform-c": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 7,
+      "col": 3,
+      "baseItemId": "medium-platform-a",
+      "baseClass": "Platform_Standard_T2x1_P4_C",
+      "isBase": false
+    },
+    "button-repeater": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 4,
+      "col": 1,
+      "baseItemId": "button-repeater",
+      "baseClass": "Actuator_Button_IT_C",
+      "isBase": true
+    },
+    "extra-large-storage": {
+      "page": 4,
+      "pageKey": "ItemCategory_LgFab",
+      "pageLabel": "大型打印机",
+      "pageEn": "Large Printer",
+      "row": 6,
+      "col": 2,
+      "baseItemId": "figurine-platform",
+      "baseClass": "Platform_Standard_T1x64_C",
+      "isBase": false
+    },
+    "solid-fuel-jump-jet": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 9,
+      "col": 1,
+      "baseItemId": "solid-fuel-jump-jet",
+      "baseClass": "ConsumableJumpjet_IT_C",
+      "isBase": true
+    },
+    "hydrazine-jet-pack": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 9,
+      "col": 2,
+      "baseItemId": "solid-fuel-jump-jet",
+      "baseClass": "ConsumableJumpjet_IT_C",
+      "isBase": false
+    },
+    "medium-sensor-arch": {
+      "page": 4,
+      "pageKey": "ItemCategory_LgFab",
+      "pageLabel": "大型打印机",
+      "pageEn": "Large Printer",
+      "row": 3,
+      "col": 1,
+      "baseItemId": "medium-sensor-arch",
+      "baseClass": "Platform_Arch_t1x6_IT_C",
+      "isBase": true
+    },
+    "xl-wind-turbine": {
+      "page": 4,
+      "pageKey": "ItemCategory_LgFab",
+      "pageLabel": "大型打印机",
+      "pageEn": "Large Printer",
+      "row": 2,
+      "col": 2,
+      "baseItemId": "solar-array",
+      "baseClass": "Solar_Array_T4_C",
+      "isBase": false
+    },
+    "large-resource-canister": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 5,
+      "col": 1,
+      "baseItemId": "large-resource-canister",
+      "baseClass": "LargeResourceCanister_IT_C",
+      "isBase": true
+    },
+    "medium-gas-canister": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 2,
+      "col": 4,
+      "baseItemId": "auto-arm",
+      "baseClass": "AutoCraneMedium_IT_C",
+      "isBase": false
+    },
+    "oxygenator": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 1,
+      "col": 2,
+      "baseItemId": "medium-printer",
+      "baseClass": "BreadboardPrinter_T2_C",
+      "isBase": false
+    },
+    "large-storage-silo-b": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 5,
+      "col": 4,
+      "baseItemId": "large-resource-canister",
+      "baseClass": "LargeResourceCanister_IT_C",
+      "isBase": false
+    },
+    "large-curved-platform": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 4,
+      "col": 5,
+      "baseItemId": "large-platform-a",
+      "baseClass": "Platform_Standard_T3x1_P4_C",
+      "isBase": false
+    },
+    "floodlight": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 3,
+      "col": 5,
+      "baseItemId": "small-canister",
+      "baseClass": "LiquidCanister_C",
+      "isBase": false
+    },
+    "large-sensor-hoop-b": {
+      "page": 4,
+      "pageKey": "ItemCategory_LgFab",
+      "pageLabel": "大型打印机",
+      "pageEn": "Large Printer",
+      "row": 4,
+      "col": 3,
+      "baseItemId": "large-sensor-ring",
+      "baseClass": "Storage_Ring_T2_T1x6_C",
+      "isBase": false
+    },
+    "xl-sensor-hoop-a": {
+      "page": 4,
+      "pageKey": "ItemCategory_LgFab",
+      "pageLabel": "大型打印机",
+      "pageEn": "Large Printer",
+      "row": 4,
+      "col": 4,
+      "baseItemId": "large-sensor-ring",
+      "baseClass": "Storage_Ring_T2_T1x6_C",
+      "isBase": false
+    },
+    "holographic-figurine": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 8,
+      "col": 3,
+      "baseItemId": "small-camera",
+      "baseClass": "ItemType_Camera_T1_C",
+      "isBase": false
+    },
+    "drill-strength-1": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 10,
+      "col": 2,
+      "baseItemId": "paver",
+      "baseClass": "Paver_T2_IT_C",
+      "isBase": false
+    },
+    "drill-mod-1": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 6,
+      "col": 1,
+      "baseItemId": "drill-mod-1",
+      "baseClass": "Augment_HardTerrain_1_C",
+      "isBase": true
+    },
+    "large-t-platform": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 4,
+      "col": 4,
+      "baseItemId": "large-platform-a",
+      "baseClass": "Platform_Standard_T3x1_P4_C",
+      "isBase": false
+    },
+    "proximity-repeater": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 4,
+      "col": 2,
+      "baseItemId": "button-repeater",
+      "baseClass": "Actuator_Button_IT_C",
+      "isBase": false
+    },
+    "solar-array": {
+      "page": 4,
+      "pageKey": "ItemCategory_LgFab",
+      "pageLabel": "大型打印机",
+      "pageEn": "Large Printer",
+      "row": 2,
+      "col": 1,
+      "baseItemId": "solar-array",
+      "baseClass": "Solar_Array_T4_C",
+      "isBase": true
+    },
+    "research-chamber": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 2,
+      "col": 1,
+      "baseItemId": "research-chamber",
+      "baseClass": "ResearchModule_Tier2_C",
+      "isBase": true
+    },
+    "smelting-furnace": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 1,
+      "col": 2,
+      "baseItemId": "large-printer",
+      "baseClass": "BreadboardPrinter_T3_C",
+      "isBase": false
+    },
+    "rtg": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 6,
+      "col": 5,
+      "baseItemId": "medium-generator",
+      "baseClass": "Generator_C",
+      "isBase": false
+    },
+    "small-trumpet-horn": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 8,
+      "col": 2,
+      "baseItemId": "small-camera",
+      "baseClass": "ItemType_Camera_T1_C",
+      "isBase": false
+    },
+    "large-fog-horn": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 6,
+      "col": 6,
+      "baseItemId": "buggy",
+      "baseClass": "RoverT2_C",
+      "isBase": false
+    },
+    "rail-station": {
+      "page": 4,
+      "pageKey": "ItemCategory_LgFab",
+      "pageLabel": "大型打印机",
+      "pageEn": "Large Printer",
+      "row": 8,
+      "col": 1,
+      "baseItemId": "rail-station",
+      "baseClass": "RailPost_Station_ItemType_C",
+      "isBase": true
+    },
+    "probe-scanner": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 8,
+      "col": 5,
+      "baseItemId": "small-camera",
+      "baseClass": "ItemType_Camera_T1_C",
+      "isBase": false
+    },
+    "tall-platform": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 7,
+      "col": 4,
+      "baseItemId": "medium-platform-a",
+      "baseClass": "Platform_Standard_T2x1_P4_C",
+      "isBase": false
+    },
+    "count-repeater": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 4,
+      "col": 4,
+      "baseItemId": "button-repeater",
+      "baseClass": "Actuator_Button_IT_C",
+      "isBase": false
+    },
+    "rail-post-bundle": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 12,
+      "col": 1,
+      "baseItemId": "rail-post-bundle",
+      "baseClass": "RailPost_ShortBundle_ItemType_C",
+      "isBase": true
+    },
+    "leveling-block": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 1,
+      "col": 2,
+      "baseItemId": "small-printer",
+      "baseClass": "BreadboardPrinter_T1_C",
+      "isBase": false
+    },
+    "rail-car": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 7,
+      "col": 2,
+      "baseItemId": "rail-engine",
+      "baseClass": "RailCar_Engine_ItemType_C",
+      "isBase": false
+    },
+    "landing-pad": {
+      "page": 4,
+      "pageKey": "ItemCategory_LgFab",
+      "pageLabel": "大型打印机",
+      "pageEn": "Large Printer",
+      "row": 7,
+      "col": 2,
+      "baseItemId": "large-rover",
+      "baseClass": "Rover_XL_C",
+      "isBase": false
+    },
+    "extra-large-platform-b": {
+      "page": 4,
+      "pageKey": "ItemCategory_LgFab",
+      "pageLabel": "大型打印机",
+      "pageEn": "Large Printer",
+      "row": 5,
+      "col": 2,
+      "baseItemId": "extra-large-platform-a",
+      "baseClass": "Platform_Standard_T4x1_P8_C",
+      "isBase": false
+    },
+    "large-storage": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 5,
+      "col": 2,
+      "baseItemId": "large-resource-canister",
+      "baseClass": "LargeResourceCanister_IT_C",
+      "isBase": false
+    },
+    "exo-request-platform": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 2,
+      "col": 2,
+      "baseItemId": "research-chamber",
+      "baseClass": "ResearchModule_Tier2_C",
+      "isBase": false
+    },
+    "narrow-mod": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 5,
+      "col": 3,
+      "baseItemId": "boost-mod",
+      "baseClass": "Augment_PerformanceBoost_C",
+      "isBase": false
+    },
+    "large-sensor-ring": {
+      "page": 4,
+      "pageKey": "ItemCategory_LgFab",
+      "pageLabel": "大型打印机",
+      "pageEn": "Large Printer",
+      "row": 4,
+      "col": 1,
+      "baseItemId": "large-sensor-ring",
+      "baseClass": "Storage_Ring_T2_T1x6_C",
+      "isBase": true
+    },
+    "medium-platform-a": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 7,
+      "col": 1,
+      "baseItemId": "medium-platform-a",
+      "baseClass": "Platform_Standard_T2x1_P4_C",
+      "isBase": true
+    },
+    "rail-junction-bundle": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 12,
+      "col": 3,
+      "baseItemId": "rail-post-bundle",
+      "baseClass": "RailPost_ShortBundle_ItemType_C",
+      "isBase": false
+    },
+    "wide-mod": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 5,
+      "col": 2,
+      "baseItemId": "boost-mod",
+      "baseClass": "Augment_PerformanceBoost_C",
+      "isBase": false
+    },
+    "buggy": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 6,
+      "col": 1,
+      "baseItemId": "buggy",
+      "baseClass": "RoverT2_C",
+      "isBase": true
+    },
+    "paver": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 10,
+      "col": 1,
+      "baseItemId": "paver",
+      "baseClass": "Paver_T2_IT_C",
+      "isBase": true
+    },
+    "medium-rover": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 6,
+      "col": 3,
+      "baseItemId": "buggy",
+      "baseClass": "RoverT2_C",
+      "isBase": false
+    },
+    "tapper": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 1,
+      "col": 3,
+      "baseItemId": "small-printer",
+      "baseClass": "BreadboardPrinter_T1_C",
+      "isBase": false
+    },
+    "extra-large-resource-canister": {
+      "page": 4,
+      "pageKey": "ItemCategory_LgFab",
+      "pageLabel": "大型打印机",
+      "pageEn": "Large Printer",
+      "row": 6,
+      "col": 3,
+      "baseItemId": "figurine-platform",
+      "baseClass": "Platform_Standard_T1x64_C",
+      "isBase": false
+    },
+    "large-rover-seat-b": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 6,
+      "col": 7,
+      "baseItemId": "buggy",
+      "baseClass": "RoverT2_C",
+      "isBase": false
+    },
+    "large-battery": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 3,
+      "col": 3,
+      "baseItemId": "large-solar-panel",
+      "baseClass": "Solar_Large_IT_C",
+      "isBase": false
+    },
+    "medium-stacked-platform": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 7,
+      "col": 6,
+      "baseItemId": "medium-platform-a",
+      "baseClass": "Platform_Standard_T2x1_P4_C",
+      "isBase": false
+    },
+    "large-stacked-platform": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 4,
+      "col": 7,
+      "baseItemId": "large-platform-a",
+      "baseClass": "Platform_Standard_T3x1_P4_C",
+      "isBase": false
+    },
+    "small-print-filter": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 1,
+      "col": 4,
+      "baseItemId": "small-printer",
+      "baseClass": "BreadboardPrinter_T1_C",
+      "isBase": false
+    },
+    "medium-print-filter": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 1,
+      "col": 5,
+      "baseItemId": "medium-printer",
+      "baseClass": "BreadboardPrinter_T2_C",
+      "isBase": false
+    },
+    "large-print-filter": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 1,
+      "col": 6,
+      "baseItemId": "large-printer",
+      "baseClass": "BreadboardPrinter_T3_C",
+      "isBase": false
+    },
+    "large-gas-canister": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 5,
+      "col": 6,
+      "baseItemId": "large-resource-canister",
+      "baseClass": "LargeResourceCanister_IT_C",
+      "isBase": false
+    },
+    "large-fluid-and-soil-canister": {
+      "page": 3,
+      "pageKey": "ItemCategory_MedFab",
+      "pageLabel": "中型打印机",
+      "pageEn": "Medium Printer",
+      "row": 5,
+      "col": 7,
+      "baseItemId": "large-resource-canister",
+      "baseClass": "LargeResourceCanister_IT_C",
+      "isBase": false
+    },
+    "walkway-bundle": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 12,
+      "col": 4,
+      "baseItemId": "rail-post-bundle",
+      "baseClass": "RailPost_ShortBundle_ItemType_C",
+      "isBase": false
+    },
+    "mega-mini-training-shuttle": {
+      "page": 4,
+      "pageKey": "ItemCategory_LgFab",
+      "pageLabel": "大型打印机",
+      "pageEn": "Large Printer",
+      "row": 7,
+      "col": 6,
+      "baseItemId": "large-rover",
+      "baseClass": "Rover_XL_C",
+      "isBase": false
+    },
+    "icon-sign": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 13,
+      "col": 1,
+      "baseItemId": "icon-sign",
+      "baseClass": "IT_IconSignPost_C",
+      "isBase": true
+    },
+    "tether-dropper": {
+      "page": 2,
+      "pageKey": "ItemCategory_SmFab",
+      "pageLabel": "小型打印机",
+      "pageEn": "Small Printer",
+      "row": 14,
+      "col": 1,
+      "baseItemId": "tether-dropper",
+      "baseClass": "IT_TetherBooper_C",
+      "isBase": true
+    },
+    "small-camera": {
+      "page": 1,
+      "pageKey": "ItemCategory_Backpack",
+      "pageLabel": "背包",
+      "pageEn": "Backpack",
+      "row": 8,
+      "col": 1,
+      "baseItemId": "small-camera",
+      "baseClass": "ItemType_Camera_T1_C",
+      "isBase": true
+    }
+  }
+}
